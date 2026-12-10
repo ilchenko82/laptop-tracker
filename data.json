@@ -1,16 +1,17 @@
 {
-  "updated_at": "2026-12-09T10:30:00+01:00",
+  "updated_at": "2026-12-10T22:45:00+01:00",
   "budget_pln": 6800,
   "alert_pln": 6500,
   "eur_pln_note": "1600 € ≈ 6800 zł",
   "criteria": [
-    "Видеокарта не слабее RTX 5070 / не менее 100 Вт (TGP)",
-    "Экран от 15\"",
-    "2 слота SO-DIMM и 2 слота M.2 (апгрейд памяти и SSD)",
+    "Видеокарта RTX 5060 или мощнее, TGP не ниже 100 Вт (лучше больше)",
+    "Экран от 16\"",
+    "2 слота SO-DIMM — апгрейд памяти",
+    "2 слота M.2 — второй SSD",
     "Игры + инженерная 3D-графика, запас на годы",
     "Бюджет 1000–1600 € (до ~6800 zł), покупка в Польше"
   ],
-  "summary": "Акции Black Weeks закончились. Лучший вариант сейчас — HyperX OMEN 16 (24 ГБ / 1 ТБ / Windows) за 7599 zł, это выше бюджета на ~800 zł. В ноябре эта модель стоила 5499 zł — ждём скидку.",
+  "summary": "Скидок пока нет: самое дешёвое из подходящего — HyperX OMEN 16 за 7499 zł, на 999 zł выше цели. Добавлены две новые модели под требования: ASUS TUF A16 с RTX 5070 (7699 zł) и ASUS TUF A18 с RTX 5060 и экраном 18\" (7989 zł).",
   "offers": [
     {
       "id": "hyperx16-24-1tb",
@@ -26,9 +27,31 @@
       "price_pln": 7599,
       "lowest_seen_pln": 7599,
       "lowest_seen_date": "2026-12-09",
-      "url": "https://www.ceneo.pl/;szukaj-hyperx+omen+16+rtx5070+oled;0112-0.htm",
-      "techrate": {"games": 8.0, "work": 7.6, "display": 9.3, "stability": 7.6, "class": "A/B"},
-      "note": "Лучшая цена за комплектацию: +100 zł к базовой версии, но вдвое больше SSD, больше памяти и Windows."
+      "url": "https://www.ceneo.pl/197077765",
+      "techrate": {
+        "games": 8.0,
+        "work": 7.6,
+        "display": 9.3,
+        "stability": 7.6,
+        "class": "A-B",
+        "name": "HP HyperX OMEN 16-am2000",
+        "url": "https://app.techrate.com.ua/laptops/gaming?gpu=RTX+5070"
+      },
+      "note": "Лучшая цена за комплектацию: +100 zł к базовой версии, но вдвое больше SSD, больше памяти и Windows.",
+      "screen_in": 16,
+      "ram_slots": 2,
+      "m2_slots": 2,
+      "slots_confirmed": true,
+      "pros": [
+        "RTX 5070 до 115 Вт, в играх держит ~105 Вт",
+        "14650HX: 16 ядер — запас для 3D и рендера",
+        "OLED QHD+ 165 Гц — лучший экран в подборке"
+      ],
+      "cons": [
+        "Процессор греется до 95 °C в тяжёлых играх",
+        "Шумный на высоких оборотах (~53–56 дБА)",
+        "Глянцевый OLED бликует, есть риск выгорания"
+      ]
     },
     {
       "id": "hyperx16-16-512",
@@ -40,13 +63,35 @@
       "tgp_confirmed": true,
       "screen": "16\" OLED QHD+ 165 Гц",
       "upgrade": "2× SO-DIMM, 2× M.2",
-      "shop": "x-kom",
+      "shop": "Ceneo / x-kom",
       "price_pln": 7499,
       "lowest_seen_pln": 5499,
       "lowest_seen_date": "2026-11-21",
-      "url": "https://www.x-kom.pl/szukaj?q=HyperX%20OMEN%2016%20i7-14650HX%20RTX5070%20OLED&sort_by=price_asc",
-      "techrate": {"games": 8.0, "work": 7.6, "display": 9.3, "stability": 7.6, "class": "A/B"},
-      "note": "В ноябре была акция за 5499 zł (−1000 zł). Цель — снова ниже 6500 zł."
+      "url": "https://www.ceneo.pl/196892030",
+      "techrate": {
+        "games": 8.0,
+        "work": 7.6,
+        "display": 9.3,
+        "stability": 7.6,
+        "class": "A-B",
+        "name": "HP HyperX OMEN 16-am2000",
+        "url": "https://app.techrate.com.ua/laptops/gaming?gpu=RTX+5070"
+      },
+      "note": "В ноябре была акция за 5499 zł (−1000 zł). Цель — снова ниже 6500 zł.",
+      "screen_in": 16,
+      "ram_slots": 2,
+      "m2_slots": 2,
+      "slots_confirmed": true,
+      "pros": [
+        "RTX 5070 до 115 Вт, в играх держит ~105 Вт",
+        "14650HX: 16 ядер — запас для 3D и рендера",
+        "OLED QHD+ 165 Гц — лучший экран в подборке"
+      ],
+      "cons": [
+        "Процессор греется до 95 °C в тяжёлых играх",
+        "Шумный на высоких оборотах (~53–56 дБА)",
+        "Глянцевый OLED бликует, есть риск выгорания"
+      ]
     },
     {
       "id": "tuf-f16",
@@ -63,8 +108,28 @@
       "lowest_seen_pln": 5499,
       "lowest_seen_date": "2026-10-29",
       "url": "https://www.x-kom.pl/szukaj?q=ASUS%20TUF%20Gaming%20F16%20RTX5070&sort_by=price_asc",
-      "techrate": {"games": 7.8, "work": 7.3, "display": 7.9, "stability": 7.0, "class": "A/B"},
-      "note": "Брать только по акции около 5500 zł. Сейчас уступает HyperX OMEN 16 и дороже."
+      "techrate": {
+        "games": 7.8,
+        "work": 7.3,
+        "display": 7.9,
+        "stability": 7.0,
+        "class": "A-B",
+        "name": "ASUS TUF Gaming F16 FX608JPR",
+        "url": "https://app.techrate.com.ua/laptops/gaming?gpu=RTX+5070"
+      },
+      "note": "Брать только по акции около 5500 zł. Сейчас уступает HyperX OMEN 16 и дороже.",
+      "screen_in": 16,
+      "ram_slots": 2,
+      "m2_slots": 2,
+      "slots_confirmed": true,
+      "pros": [
+        "RTX 5070 до 115 Вт и HX-процессор",
+        "Простой апгрейд: 2× SO-DIMM и 2× M.2"
+      ],
+      "cons": [
+        "Экран IPS WUXGA заметно проще OLED",
+        "Без акции дороже HyperX OMEN 16"
+      ]
     },
     {
       "id": "omen16-outlet",
@@ -82,18 +147,175 @@
       "lowest_seen_date": "2026-12-09",
       "url": "https://www.x-kom.pl/szukaj?q=HP%20OMEN%2016%20Ultra%207-255H%20RTX5070&sort_by=price_asc",
       "techrate": null,
-      "note": "В бюджете, но мощность видеокарты HP не публикует, экран слабее, процессор не HX. Уточнить TGP и экран."
+      "note": "В бюджете, но мощность видеокарты HP не публикует, экран слабее, процессор не HX. Уточнить TGP и экран.",
+      "screen_in": 16,
+      "ram_slots": 2,
+      "m2_slots": 2,
+      "slots_confirmed": true,
+      "pros": [
+        "Единственный вариант в бюджете прямо сейчас"
+      ],
+      "cons": [
+        "Мощность видеокарты HP не публикует",
+        "Процессор не HX, экран 144 Гц попроще",
+        "Аутлет: проверить состояние и гарантию"
+      ]
+    },
+    {
+      "id": "tuf-a16-5070",
+      "status": "top",
+      "model": "ASUS TUF Gaming A16 (FA608UP)",
+      "config": "Ryzen 7 260 · 16 ГБ · 512 ГБ",
+      "gpu": "RTX 5070",
+      "tgp_w": 115,
+      "tgp_confirmed": true,
+      "screen": "16\" IPS FHD+ 165 Гц",
+      "screen_in": 16,
+      "upgrade": "2× SO-DIMM, 2× M.2",
+      "ram_slots": 2,
+      "m2_slots": 2,
+      "slots_confirmed": true,
+      "shop": "Ceneo",
+      "price_pln": 7699,
+      "lowest_seen_pln": 7699,
+      "lowest_seen_date": "2026-12-10",
+      "url": "https://www.ceneo.pl/187586420",
+      "techrate": {
+        "games": 7.9,
+        "work": 7.3,
+        "display": 7.8,
+        "stability": 7.7,
+        "class": "A-B",
+        "name": "ASUS TUF Gaming A16 2025 FA608UP",
+        "url": "https://app.techrate.com.ua/laptops/gaming?gpu=RTX+5070"
+      },
+      "pros": [
+        "RTX 5070 до 115 Вт, MUX и Advanced Optimus",
+        "Лучшая стабильность в подборке (7.7)",
+        "Слоты подтверждены ASUS и LaptopMedia"
+      ],
+      "cons": [
+        "Ryzen 7 260 слабее HX для рендера",
+        "Экран FHD+ — проще OLED у HyperX",
+        "Шумный в режиме Turbo (~54 дБА)"
+      ],
+      "note": "Новая находка. По играм почти как HyperX OMEN 16, но экран и процессор слабее. Интересен со скидкой до ~6500 zł.",
+      "found_date": "2026-12-10"
+    },
+    {
+      "id": "tuf-a18-5060",
+      "status": "alt",
+      "model": "ASUS TUF Gaming A18 (FA808UM)",
+      "config": "Ryzen 7 260 · 16 ГБ · 512 ГБ",
+      "gpu": "RTX 5060",
+      "tgp_w": 115,
+      "tgp_confirmed": true,
+      "screen": "18\" IPS QHD+ 240 Гц",
+      "screen_in": 18,
+      "upgrade": "2× SO-DIMM, 2× M.2",
+      "ram_slots": 2,
+      "m2_slots": 2,
+      "slots_confirmed": true,
+      "shop": "Ceneo",
+      "price_pln": 7989,
+      "lowest_seen_pln": 7989,
+      "lowest_seen_date": "2026-12-10",
+      "url": "https://www.ceneo.pl/187754547",
+      "techrate": {
+        "games": 7.7,
+        "work": 7.7,
+        "display": 8.9,
+        "stability": 7.5,
+        "class": "A-B",
+        "name": "ASUS TUF Gaming A18 2025 FA808UM",
+        "url": "https://app.techrate.com.ua/laptops/gaming?gpu=RTX+5060"
+      },
+      "pros": [
+        "Большой экран 18\" 2560×1600 240 Гц — удобно для 3D-работы",
+        "RTX 5060 на полные 115 Вт",
+        "Хорошие отзывы владельцев (~4,7/5)"
+      ],
+      "cons": [
+        "RTX 5060 слабее 5070, 8 ГБ видеопамяти",
+        "Тяжёлый — 2,6 кг",
+        "Дороже, чем HyperX с более мощной видеокартой"
+      ],
+      "note": "Новая находка. Самый большой экран, но за эти деньги RTX 5070 выгоднее. Смотреть только при скидке.",
+      "found_date": "2026-12-10"
     }
   ],
   "history": [
-    {"date": "2026-10-29", "id": "tuf-f16", "price_pln": 5499, "source": "Акция Black Weeks в x-kom (ithardware.pl)"},
-    {"date": "2026-11-21", "id": "hyperx16-16-512", "price_pln": 5499, "source": "Акция в x-kom (lowcygier.pl)"},
-    {"date": "2026-12-09", "id": "hyperx16-16-512", "price_pln": 7499, "source": "x-kom"},
-    {"date": "2026-12-09", "id": "hyperx16-24-1tb", "price_pln": 7599, "source": "Ceneo"},
-    {"date": "2026-12-09", "id": "tuf-f16", "price_pln": 7919, "source": "x-kom"},
-    {"date": "2026-12-09", "id": "omen16-outlet", "price_pln": 6110, "source": "x-kom Outlet"}
+    {
+      "date": "2026-10-29",
+      "id": "tuf-f16",
+      "price_pln": 5499,
+      "source": "Акция Black Weeks в x-kom (ithardware.pl)"
+    },
+    {
+      "date": "2026-11-21",
+      "id": "hyperx16-16-512",
+      "price_pln": 5499,
+      "source": "Акция в x-kom (lowcygier.pl)"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "hyperx16-16-512",
+      "price_pln": 7499,
+      "source": "x-kom"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "hyperx16-24-1tb",
+      "price_pln": 7599,
+      "source": "Ceneo"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "tuf-f16",
+      "price_pln": 7919,
+      "source": "x-kom"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "omen16-outlet",
+      "price_pln": 6110,
+      "source": "x-kom Outlet"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "hyperx16-16-512",
+      "price_pln": 7499,
+      "source": "Ceneo"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "hyperx16-24-1tb",
+      "price_pln": 7599,
+      "source": "Ceneo"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "tuf-a16-5070",
+      "price_pln": 7699,
+      "source": "Ceneo"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "tuf-a18-5060",
+      "price_pln": 7989,
+      "source": "Ceneo"
+    }
   ],
   "alerts": [
-    {"date": "2026-12-09", "level": "info", "text": "Старт мониторинга. Акции Black Weeks на HyperX OMEN 16 и ASUS TUF F16 закончились, цены вернулись к 7500–7900 zł."}
+    {
+      "date": "2026-12-09",
+      "level": "info",
+      "text": "Старт мониторинга. Акции Black Weeks на HyperX OMEN 16 и ASUS TUF F16 закончились, цены вернулись к 7500–7900 zł."
+    },
+    {
+      "date": "2026-12-10",
+      "level": "info",
+      "text": "Требования обновлены: RTX 5060 и выше от 100 Вт, экран от 16\", 2× SO-DIMM + 2× M.2. Добавлены ASUS TUF A16 (RTX 5070, 7699 zł) и ASUS TUF A18 (RTX 5060, 18\", 7989 zł). HP OMEN MAX 16, Acer Helios Neo 16S и HP OMEN 17 подходят по железу, но в Польше стоят от 10 000 zł."
+    }
   ]
 }
