@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:55:00+01:00",
+  "updated_at": "2026-12-13T09:40:00+01:00",
   "budget_pln": 6800,
   "alert_pln": 6500,
   "eur_pln_note": "1600 € ≈ 6800 zł",
@@ -11,7 +11,7 @@
     "Игры + инженерная 3D-графика, запас на годы",
     "Бюджет 1000–1600 € (до ~6800 zł), покупка в Польше"
   ],
-  "summary": "Скидок нет. HyperX OMEN 16 (16 ГБ/2×512 ГБ, без Windows) в Neonet — 7699 zł, без изменений; цель — ниже 6500 zł. ASUS TUF F16 FX608JPR без Windows закончился в RTV Euro AGD и Komputronik. Ноябрьские акции на ASUS TUF A16 (5729 zł по коду) и другие модели завершились. Цены остальных моделей сегодня проверить не удалось — оставлены прежние. Новых подходящих моделей и акций не найдено. Проверено без компьютера, по поиску — цены могут быть неточными",
+  "summary": "Скидок нет. HyperX OMEN 16 (16 ГБ/512 ГБ, без Windows) — 7499 zł в трёх магазинах, до цели 6500 zł не хватает ~1000 zł. ASUS TUF A16 подорожал до 7899 zł (+200), TUF F16 в x-kom — 7919 zł (последние штуки). Дешёвые Gigabyte Gaming A16/A18 с RTX 5070 за 5779–5979 zł в x-kom не подходят: видеокарта ограничена ~85 Вт. ROG Strix G16 G614PP и Legion Pro 5 16 подходят по железу, но стоят от 8990 и 9199 zł. Ждём акции.",
   "offers": [
     {
       "id": "hyperx16-24-1tb",
@@ -23,7 +23,7 @@
       "tgp_confirmed": true,
       "screen": "16\" OLED QHD+ 165 Гц",
       "upgrade": "2× SO-DIMM, 2× M.2",
-      "shop": "Ceneo (4 магазина)",
+      "shop": "Morele (через Ceneo)",
       "price_pln": 7599,
       "lowest_seen_pln": 7599,
       "lowest_seen_date": "2026-12-09",
@@ -176,7 +176,7 @@
       "m2_slots": 2,
       "slots_confirmed": true,
       "shop": "Ceneo",
-      "price_pln": 7699,
+      "price_pln": 7899,
       "lowest_seen_pln": 7699,
       "lowest_seen_date": "2026-12-10",
       "url": "https://www.ceneo.pl/187586420",
@@ -310,6 +310,42 @@
       "id": "hyperx16-16-512",
       "price_pln": 7499,
       "source": "Neonet (7999 zł с Windows, без ОС −500 zł)"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "hyperx16-24-1tb",
+      "price_pln": 7599,
+      "source": "Ceneo (Morele)"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "hyperx16-16-512",
+      "price_pln": 7499,
+      "source": "Ceneo (3 магазина)"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "tuf-f16",
+      "price_pln": 7919,
+      "source": "x-kom"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "omen16-outlet",
+      "price_pln": 6110,
+      "source": "x-kom Outlet"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "tuf-a16-5070",
+      "price_pln": 7899,
+      "source": "Ceneo"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "tuf-a18-5060",
+      "price_pln": 7989,
+      "source": "Ceneo"
     }
   ],
   "alerts": [
