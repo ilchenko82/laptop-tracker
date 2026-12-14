@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T12:30:00+01:00",
+  "updated_at": "2026-12-14T15:05:00+01:00",
   "budget_pln": 6800,
   "alert_pln": 6500,
   "eur_pln_note": "1600 € ≈ 6800 zł",
@@ -11,7 +11,7 @@
     "Игры + инженерная 3D-графика, запас на годы",
     "Бюджет 1000–1600 € (до ~6800 zł), покупка в Польше"
   ],
-  "summary": "Скидок нет, к обеду цены не изменились. HyperX OMEN 16 (16 ГБ/512 ГБ, без Windows) стоит 7499 zł в x-kom, Neonet и на Allegro; до цели 6500 zł не хватает ~1000 zł. TUF A16 стоит 7899 zł, TUF F16 — 7919 zł, TUF A18 — 7989 zł. Из новых в рейтинге: Gigabyte Gaming A16 PRO (RTX 5070 Ti, 115 Вт) в x-kom стоит от 9399 zł, это выше бюджета. Gigabyte A16/A18 с RTX 5070 за 5779–5979 zł не подходят: видеокарта ограничена ~85 Вт. Ждём акции.",
+  "summary": "Скидок нет. HyperX OMEN 16 (16 ГБ/512 ГБ, без Windows) по-прежнему 7499 zł (Neonet: 7999 zł с Windows); до цели 6500 zł не хватает ~1000 zł. ASUS TUF A18 подешевел до 7799 zł по промокоду в RTV Euro AGD (до 17.12), но это выше бюджета. TUF A16 — от 7899 zł (в Neonet 8299 zł), TUF F16 почти везде закончился. Новых подходящих акций не найдено, ждём. Проверено без компьютера, по поиску — цены могут быть неточными.",
   "offers": [
     {
       "id": "hyperx16-24-1tb",
@@ -117,7 +117,7 @@
         "name": "ASUS TUF Gaming F16 FX608JPR",
         "url": "https://app.techrate.com.ua/laptops/gaming?gpu=RTX+5070"
       },
-      "note": "Брать только по акции около 5500 zł. Сейчас уступает HyperX OMEN 16 и дороже.",
+      "note": "Брать только по акции около 5500 zł. Сейчас уступает HyperX OMEN 16 и дороже. 14.12: в RTV Euro AGD снят с продажи, в Morele и Komputronik нет в наличии — модель уходит с рынка.",
       "screen_in": 16,
       "ram_slots": 2,
       "m2_slots": 2,
@@ -216,11 +216,11 @@
       "ram_slots": 2,
       "m2_slots": 2,
       "slots_confirmed": true,
-      "shop": "Ceneo",
-      "price_pln": 7989,
-      "lowest_seen_pln": 7989,
-      "lowest_seen_date": "2026-12-10",
-      "url": "https://www.ceneo.pl/187754547",
+      "shop": "RTV Euro AGD (с кодом до 17.12)",
+      "price_pln": 7799,
+      "lowest_seen_pln": 7799,
+      "lowest_seen_date": "2026-12-14",
+      "url": "https://www.euro.com.pl/laptopy-i-netbooki/asus-tuf-gaming-a18-2025-fa808um-s9016w-18-240hz-ryzen-7-260-16gb-ram-512gb-dysk-ssd-rtx5060-dlss4-win11-szary.bhtml",
       "techrate": {
         "games": 7.7,
         "work": 7.7,
@@ -346,6 +346,18 @@
       "id": "tuf-a18-5060",
       "price_pln": 7989,
       "source": "Ceneo"
+    },
+    {
+      "date": "2026-12-14",
+      "id": "hyperx16-16-512",
+      "price_pln": 7499,
+      "source": "Neonet (7999 zł с Windows, без ОС −500 zł)"
+    },
+    {
+      "date": "2026-12-14",
+      "id": "tuf-a18-5060",
+      "price_pln": 7799,
+      "source": "RTV Euro AGD (промокод до 17.12)"
     }
   ],
   "alerts": [
@@ -358,6 +370,11 @@
       "date": "2026-12-10",
       "level": "info",
       "text": "Требования обновлены: RTX 5060 и выше от 100 Вт, экран от 16\", 2× SO-DIMM + 2× M.2. Добавлены ASUS TUF A16 (RTX 5070, 7699 zł) и ASUS TUF A18 (RTX 5060, 18\", 7989 zł). HP OMEN MAX 16, Acer Helios Neo 16S и HP OMEN 17 подходят по железу, но в Польше стоят от 10 000 zł."
+    },
+    {
+      "date": "2026-12-14",
+      "level": "info",
+      "text": "ASUS TUF A18 (RTX 5060) в RTV Euro AGD по промокоду до 17.12 — 7799 zł (было 7989). Выше бюджета. ASUS TUF F16 пропадает из магазинов."
     }
   ]
 }
