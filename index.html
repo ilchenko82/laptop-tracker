@@ -243,7 +243,10 @@
   /* Проверка требований: [короткая метка, полная подпись, ok|no|q] */
   function checks(o){
     var g = (o.gpu||'').replace(/\s+Laptop/i,'').trim(), r = [];
-    r.push(['GPU', g + ' — не ниже 5060', TIER.indexOf(g) >= 0 ? 'ok' : 'no']);
+    var gi = TIER.indexOf(g);
+    if(gi >= 1) r.push(['GPU', g + ' — не ниже 5070', 'ok']);
+    else if(gi === 0 && o.gpu_exception) r.push(['GPU', g + ' — исключение: ' + o.gpu_exception, 'ok']);
+    else r.push(['GPU', g + (gi === 0 ? ' — слабее 5070, остальное не компенсирует' : ' — нужна RTX 5070 или мощнее'), 'no']);
     r.push(['W', o.tgp_w ? 'TGP ' + o.tgp_w + ' Вт' + (o.tgp_confirmed ? '' : ' (не подтверждено)') : 'TGP неизвестен', !o.tgp_w || !o.tgp_confirmed ? 'q' : o.tgp_w >= 100 ? 'ok' : 'no']);
     r.push(['16', (o.screen_in || '?') + '″ — от 16″', o.screen_in == null ? 'q' : o.screen_in >= 16 ? 'ok' : 'no']);
     var sc = o.slots_confirmed === false;

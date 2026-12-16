@@ -4,7 +4,7 @@
   "alert_pln": 6500,
   "eur_pln_note": "1600 € ≈ 6800 zł",
   "criteria": [
-    "Видеокарта RTX 5060 или мощнее, TGP не ниже 100 Вт (лучше больше)",
+    "Видеокарта RTX 5070 или мощнее, TGP не ниже 100 Вт (лучше больше). RTX 5060 от 100 Вт — только как исключение, если процессор, память и экран заметно лучше, чем у аналога с 5070",
     "Экран от 16\"",
     "2 слота SO-DIMM — апгрейд памяти",
     "2 слота M.2 — второй SSD",
@@ -275,81 +275,6 @@
         "Экран бледный: ~62% sRGB, 300 нит",
         "Процессор не HX, в максимуме очень шумный"
       ]
-    },
-    {
-      "id": "hyperx16-5060",
-      "model": "HyperX OMEN 16 (RTX 5060)",
-      "config": "i7-14650HX · 16 ГБ · 512 ГБ · без Windows (D8ZX6EA)",
-      "tgp_confirmed": false,
-      "screen": "16\" IPS QHD+ 240 Гц",
-      "shop": "Neonet",
-      "price_pln": 5566,
-      "lowest_seen_pln": 5566,
-      "url": "https://www.neonet.pl/p/1520144-laptop-hyperx-omen-16-i7-14650hx-16gb-512-rtx5060-240hz.html",
-      "pros": [
-        "Самый дешёвый подходящий вариант: скидка 1000 zł",
-        "Тот же HX-процессор, что у фаворита",
-        "Матовый экран QHD+ 240 Гц, один слот памяти свободен"
-      ],
-      "cons": [
-        "RTX 5060 слабее 5070",
-        "Зарядки нет в комплекте: +198–396 zł (нужна от 280 Вт)",
-        "Windows покупать отдельно"
-      ],
-      "note": "Акция действует и 16.12: 5566 zł вместо 6566 zł, с зарядкой и Windows выйдет около 6260 zł. Перед покупкой спросить в магазине TGP видеокарты.",
-      "gpu": "RTX 5060",
-      "tgp_w": 115,
-      "screen_in": 16,
-      "upgrade": "2× SO-DIMM, 2× M.2",
-      "ram_slots": 2,
-      "m2_slots": 2,
-      "slots_confirmed": true,
-      "techrate": null,
-      "lowest_seen_date": "2026-12-15",
-      "found_date": "2026-12-15",
-      "status": "alt",
-      "techrate_note": "есть HyperX OMEN 16-am2000 с RTX 5060, но на Core Ultra 7 и с экраном FHD+ 165 Гц"
-    },
-    {
-      "id": "legion-pro5-5060",
-      "model": "Lenovo Legion Pro 5 16IAX10",
-      "config": "Ultra 7 251HX · 16 ГБ · 512 ГБ · без Windows (83F300ASPB)",
-      "tgp_confirmed": true,
-      "screen": "16\" OLED QHD+ 240 Гц",
-      "shop": "elenovo.pl",
-      "price_pln": 6799,
-      "lowest_seen_pln": 6799,
-      "url": "https://elenovo.pl/lenovo-legion-pro-5-16iax10-intel-core-ultra-7-251hx-16-16gb-512gb-ssd",
-      "pros": [
-        "RTX 5060 на 115 Вт и все слоты подтверждены Lenovo",
-        "OLED QHD+ и свежий HX-процессор",
-        "Один слот памяти свободен"
-      ],
-      "cons": [
-        "RTX 5060 слабее 5070",
-        "Процессор греется до 100 °C и выше под нагрузкой",
-        "Низкая стабильность в TechRate (6.2), Windows отдельно"
-      ],
-      "note": "Скидка 2200 zł от цены 8999 zł в elenovo.pl, 16.12 действует. За 6499 zł Acer Nitro 16S даёт RTX 5070, но здесь лучше экран и процессор.",
-      "gpu": "RTX 5060",
-      "tgp_w": 115,
-      "screen_in": 16,
-      "upgrade": "2× SO-DIMM, 2× M.2",
-      "ram_slots": 2,
-      "m2_slots": 2,
-      "slots_confirmed": true,
-      "techrate": {
-        "games": 7.8,
-        "work": 7.9,
-        "display": 8.8,
-        "stability": 6.2,
-        "class": "A-B",
-        "name": "Lenovo Legion Pro 5 16IAX10",
-        "url": "https://app.techrate.com.ua/laptops/lenovo-legion-pro-5-16iax10-c189"
-      },
-      "lowest_seen_date": "2026-12-15",
-      "found_date": "2026-12-15",
-      "status": "alt"
     }
   ],
   "history": [
@@ -608,6 +533,11 @@
       "date": "2026-12-16",
       "level": "info",
       "text": "Новая модель: HyperX OMEN 16 на Ryzen 9 9955HX с OLED — 7999 zł в Morele, по каталогу 12 ГБ видеопамяти. ASUS TUF A18 (RTX 5060, 7799 zł) убран как невыгодный."
+    },
+    {
+      "date": "2026-12-16",
+      "level": "info",
+      "text": "Требования ужесточены: видеокарта не ниже RTX 5070 от 100 Вт; RTX 5060 — только если процессор, память и экран заметно лучше аналога с 5070. Убраны HyperX OMEN 16 с RTX 5060 и Lenovo Legion Pro 5 с RTX 5060 — остальное железо не компенсирует более слабую видеокарту."
     }
   ],
   "bot": {

@@ -289,8 +289,8 @@ def discover(conf, tracked_names):
             if not fam:
                 continue
             inch, gpu = screen_inches(it), gpu_of(it)
-            if not gpu or (inch is not None and inch < 16):
-                continue
+            if not gpu or gpu == 'RTX 5060' or (inch is not None and inch < 16):
+                continue  # RTX 5060 — только как исключение, его оценивает Claude вручную
             if not it.get('min') or it['min'] > disc['max_price']:
                 continue
             bad = re.compile(conf['bad_condition'])
@@ -401,8 +401,9 @@ def main():
         if suspicious:
             add_alert('info', f"{name}: цена {price} zł в {shop} — подозрительно низкая, проверить вручную.",
                       f"sus:{o['id']}", price)
-        good_gpu = o.get('tgp_confirmed') and (o.get('tgp_w') or 0) >= 100
-        if not suspicious and ((o['status'] == 'top' and price <= alert) or (good_gpu and price <= budget)):
+        tier_ok = bool(re.search(r'RTX ?50(70|80|90)', o.get('gpu', ''))) or bool(o.get('gpu_exception'))
+        good_gpu = tier_ok and o.get('tgp_confirmed') and (o.get('tgp_w') or 0) >= 100
+        if not suspicious and tier_ok and ((o['status'] == 'top' and price <= alert) or (good_gpu and price <= budget)):
             add_alert('deal', f"{name} — {price} zł в {shop}. " +
                       ('Ниже цели 6500 zł — можно брать.' if price <= alert else 'В бюджете.'),
                       f"deal:{o['id']}", price)
@@ -448,6 +449,7 @@ def main():
         cfg = ' · '.join(b['config'].split(' · ')[1:3])
         verdict = ('ниже цели — можно брать!' if gap <= 0 else f'до цели {alert} zł не хватает {gap} zł.')
         budget_ok = sorted([o for o in data['offers'] if o['price_pln'] <= budget and o.get('tgp_confirmed')
+                            and (re.search(r'RTX ?50(70|80|90)', o.get('gpu', '')) or o.get('gpu_exception'))
                             and (o.get('tgp_w') or 0) >= 100 and not o.get('auto_status')
                             and not re.search(r'(?i)outlet|аутлет', o['model'] + ' ' + o.get('shop', ''))],
                            key=lambda o: o['price_pln'])

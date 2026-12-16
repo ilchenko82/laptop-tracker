@@ -101,49 +101,6 @@
         "1 ?TB"
       ]
     },
-    "hyperx16-5060": {
-      "skapiec": [
-        "D8ZX6EA"
-      ],
-      "morele": "D8ZX6EA",
-      "allegro": "D8ZX6EA",
-      "direct": [
-        {
-          "shop": "Neonet",
-          "url": "https://www.neonet.pl/p/1520144-laptop-hyperx-omen-16-i7-14650hx-16gb-512-rtx5060-240hz.html"
-        }
-      ],
-      "match": [
-        "D8ZX6EA"
-      ],
-      "exclude": [
-        "D8ZX6EA_",
-        "/ ?(24|32|40|48|56|64) ?GB",
-        "2 ?TB",
-        "1 ?TB"
-      ]
-    },
-    "legion-pro5-5060": {
-      "skapiec": [
-        "83F300ASPB"
-      ],
-      "morele": "83F300ASPB",
-      "allegro": "83F300ASPB",
-      "direct": [
-        {
-          "shop": "elenovo.pl",
-          "url": "https://elenovo.pl/lenovo-legion-pro-5-16iax10-intel-core-ultra-7-251hx-16-16gb-512gb-ssd"
-        }
-      ],
-      "match": [
-        "83F300ASPB"
-      ],
-      "exclude": [
-        "/ ?(24|32|40|48|56|64) ?GB",
-        "2 ?TB",
-        "1 ?TB"
-      ]
-    },
     "nitro16s-5070": {
       "skapiec": [
         "NH.QXKEP.001",
@@ -180,10 +137,8 @@
     "queries": [
       "rtx 5070 16",
       "rtx 5070 ti 16",
-      "rtx 5060 16",
       "rtx 5080 16",
       "rtx 5070 18",
-      "rtx 5060 18",
       "HyperX OMEN 16",
       "TUF Gaming F16",
       "TUF Gaming A16",
@@ -284,7 +239,8 @@
       "FX607",
       "Nitro V"
     ],
-    "max_price": 8000
+    "max_price": 8000,
+    "min_gpu": "RTX 5070"
   },
   "bad_condition": "(?i)ekspozycj|powystawow|outlet|odnowion|refurb|używan|uzywan|po zwrocie|uszkodz|klasa [bc]\\b|grade [bc]\\b|b-grade|open box",
   "allegro": {
