@@ -1,0 +1,24 @@
+name: probe
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: probe }
+      - name: Fetch pages
+        run: |
+          mkdir -p out
+          UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
+          i=0
+          while read -r url; do
+            i=$((i+1))
+            code=$(curl -sL --compressed -A "$UA" -H 'Accept-Language: pl-PL,pl;q=0.9' -H 'Accept: text/html,application/xhtml+xml' -o out/p$i.html -w '%{http_code}' --max-time 30 "$url" || echo ERR)
+            echo "$i $code $(wc -c < out/p$i.html) $url" | tee -a out/index.txt
+          done < probe_urls.txt
+      - name: Push output
+        run: |
+          git config user.name probe-bot; git config user.email probe@users.noreply.github.com
+          git checkout --orphan probe-output; git rm -rfq --cached . ; git add out; git commit -qm probe; git push -f origin probe-output
