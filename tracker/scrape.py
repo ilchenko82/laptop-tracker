@@ -346,7 +346,7 @@ def main():
             continue
         if not found:
             report['offers'][o['id']] = 'не найдено'
-            o['auto_status'] = 'нет в продаже у проверенных магазинов (по Skąpiec/Morele)'
+            o['auto_status'] = 'не найдено автоматически (Skąpiec/Morele) — проверить в x-kom/Ceneo'
             continue
         ok_sources += 1
         o.pop('auto_status', None)
@@ -448,7 +448,9 @@ def main():
         cfg = ' · '.join(b['config'].split(' · ')[1:3])
         verdict = ('ниже цели — можно брать!' if gap <= 0 else f'до цели {alert} zł не хватает {gap} zł.')
         budget_ok = sorted([o for o in data['offers'] if o['price_pln'] <= budget and o.get('tgp_confirmed')
-                            and (o.get('tgp_w') or 0) >= 100 and not o.get('auto_status')], key=lambda o: o['price_pln'])
+                            and (o.get('tgp_w') or 0) >= 100 and not o.get('auto_status')
+                            and not re.search(r'(?i)outlet|аутлет', o['model'] + ' ' + o.get('shop', ''))],
+                           key=lambda o: o['price_pln'])
         extra = ''
         if budget_ok:
             c = budget_ok[0]
