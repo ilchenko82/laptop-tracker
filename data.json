@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:56+01:00",
+  "updated_at": "2026-12-16T10:26+01:00",
   "budget_pln": 6800,
   "alert_pln": 6500,
   "eur_pln_note": "1600 € ≈ 6800 zł",
@@ -11,7 +11,7 @@
     "Игры + инженерная 3D-графика, запас на годы",
     "Бюджет 1000–1600 € (до ~6800 zł), покупка в Польше"
   ],
-  "summary": "Автопроверка 16.12 09:56: лучшая цена фаворита — HyperX OMEN 16 (24 ГБ · 1 ТБ) 7099 zł в Morele, до цели 6500 zł не хватает 599 zł. В бюджете: HP OMEN 16 (аутлет) (RTX 5070) за 6110 zł в x-kom Outlet.",
+  "summary": "Автопроверка 16.12 10:26: лучшая цена фаворита — HyperX OMEN 16 (24 ГБ · 1 ТБ) 7099 zł в Morele, до цели 6500 zł не хватает 599 zł. В бюджете: HP OMEN 16 (аутлет) (RTX 5070) за 6110 zł в x-kom Outlet.",
   "offers": [
     {
       "id": "hyperx16-24-1tb",
@@ -630,11 +630,11 @@
       "drop:hyperx16-amd-5070": 7999,
       "deal:nitro16s-5070": 6499
     },
-    "last_run": "2026-12-16T09:56+01:00",
+    "last_run": "2026-12-16T10:26+01:00",
     "last_ok_sources": 7
   },
   "market": {
-    "checked_at": "2026-12-16T09:56+01:00",
+    "checked_at": "2026-12-16T10:26+01:00",
     "items": [
       {
         "condition": "витрина/аутлет",
@@ -657,17 +657,6 @@
         "price_pln": 6998,
         "shop": "Morele",
         "url": "https://www.skapiec.pl/site/cat/17/comp/953082072"
-      },
-      {
-        "condition": "новый",
-        "family": "HyperX OMEN 16 (i7/i9 HX)",
-        "confirmed": true,
-        "name": "HyperX OMEN 16-am2004ne / DL7Q5EA / Intel i7 / 16GB / 512GB / RTX 5060 / 16\" 2k 240Hz / Win 11 / Czarny",
-        "gpu": "RTX 5060",
-        "screen_in": 16.0,
-        "price_pln": 6999,
-        "shop": "Empik",
-        "url": "https://www.skapiec.pl/site/cat/17/comp/977066039"
       },
       {
         "condition": "новый",
