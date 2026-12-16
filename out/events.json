@@ -1,0 +1,28 @@
+{
+ "failed": false,
+ "events": [
+  {
+   "level": "deal",
+   "text": "Lenovo Legion Pro 5 16IAX10 (16 ГБ/512 ГБ) — 6799 zł в elenovo.pl. В бюджете."
+  },
+  {
+   "level": "info",
+   "text": "ASUS TUF Gaming F16 (RTX 5060) — 5999 zł в MediaMarkt: ASUS TUF Gaming F16 i5-14450HX/32GB/2TB/Win11 RTX5060 165Hz FX608JMR-RV121W. Это товар с витрины/аутлет — проверить состояние."
+  }
+ ],
+ "report": {
+  "checked_at": "2026-12-16T09:11+01:00",
+  "offers": {
+   "hyperx16-24-1tb": "7099 zł (Morele); было 7299",
+   "hyperx16-16-512": "7499 zł (Neonet); было 7499",
+   "tuf-f16": "не найдено",
+   "omen16-outlet": "ручная проверка",
+   "tuf-a16-5070": "дешевле 7899 zł не найдено (7999 zł), прежний магазин не виден — цену не меняю",
+   "tuf-a18-5060": "7799 zł (RTV Euro AGD); было 7799",
+   "hyperx16-5060": "5566 zł (Neonet); было 5566",
+   "legion-pro5-5060": "6799 zł (elenovo.pl); было 6799"
+  },
+  "errors": [],
+  "market": 11
+ }
+}

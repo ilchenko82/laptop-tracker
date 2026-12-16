@@ -1,0 +1,673 @@
+{
+  "updated_at": "2026-12-16T09:11+01:00",
+  "budget_pln": 6800,
+  "alert_pln": 6500,
+  "eur_pln_note": "1600 € ≈ 6800 zł",
+  "criteria": [
+    "Видеокарта RTX 5060 или мощнее, TGP не ниже 100 Вт (лучше больше)",
+    "Экран от 16\"",
+    "2 слота SO-DIMM — апгрейд памяти",
+    "2 слота M.2 — второй SSD",
+    "Игры + инженерная 3D-графика, запас на годы",
+    "Бюджет 1000–1600 € (до ~6800 zł), покупка в Польше"
+  ],
+  "summary": "Автопроверка 16.12 09:11: лучшая цена — HyperX OMEN 16 (24 ГБ · 1 ТБ) 7099 zł в Morele, до цели 6500 zł не хватает 599 zł. Дешевле среди подходящих серий: ASUS TUF Gaming F16 (RTX 5060) за 5999 zł в MediaMarkt.",
+  "offers": [
+    {
+      "id": "hyperx16-24-1tb",
+      "status": "top",
+      "model": "HyperX OMEN 16",
+      "config": "i7-14650HX · 24 ГБ · 1 ТБ · Windows 11 (D9SB8EA)",
+      "gpu": "RTX 5070",
+      "tgp_w": 115,
+      "tgp_confirmed": true,
+      "screen": "16\" OLED QHD+ 165 Гц",
+      "upgrade": "2× SO-DIMM, 2× M.2",
+      "shop": "Morele",
+      "price_pln": 7099,
+      "lowest_seen_pln": 7099,
+      "lowest_seen_date": "2026-12-16",
+      "url": "https://www.morele.net/laptop-hp-hyperx-omen-16-am2024nwx-i7-14650hx-24-gb-1-tb-w11-rtx-5070-165-hz-d9sb8ea-600590513/",
+      "techrate": {
+        "games": 8.0,
+        "work": 7.6,
+        "display": 9.3,
+        "stability": 7.6,
+        "class": "A-B",
+        "name": "HP HyperX OMEN 16-am2000",
+        "url": "https://app.techrate.com.ua/laptops/gaming?gpu=RTX+5070"
+      },
+      "note": "15.12 подешевел в Morele до 7299 zł. Сейчас дешевле базовой версии 16 ГБ/512 ГБ, при этом больше памяти, вдвое больше SSD и есть Windows.",
+      "screen_in": 16,
+      "ram_slots": 2,
+      "m2_slots": 2,
+      "slots_confirmed": true,
+      "pros": [
+        "RTX 5070 до 115 Вт, в играх держит ~105 Вт",
+        "14650HX: 16 ядер — запас для 3D и рендера",
+        "OLED QHD+ 165 Гц — лучший экран в подборке"
+      ],
+      "cons": [
+        "Процессор греется до 95 °C в тяжёлых играх",
+        "Шумный на высоких оборотах (~53–56 дБА)",
+        "Глянцевый OLED бликует, есть риск выгорания"
+      ]
+    },
+    {
+      "id": "hyperx16-16-512",
+      "status": "top",
+      "model": "HyperX OMEN 16",
+      "config": "i7-14650HX · 16 ГБ · 512 ГБ · без Windows",
+      "gpu": "RTX 5070",
+      "tgp_w": 115,
+      "tgp_confirmed": true,
+      "screen": "16\" OLED QHD+ 165 Гц",
+      "upgrade": "2× SO-DIMM, 2× M.2",
+      "shop": "Neonet",
+      "price_pln": 7499,
+      "lowest_seen_pln": 5499,
+      "lowest_seen_date": "2026-11-21",
+      "url": "https://www.neonet.pl/p/1520216-laptop-hyperx-omen-16-i7-14650hx-16gb-512-rtx5070-oled-165hz.html",
+      "techrate": {
+        "games": 8.0,
+        "work": 7.6,
+        "display": 9.3,
+        "stability": 7.6,
+        "class": "A-B",
+        "name": "HP HyperX OMEN 16-am2000",
+        "url": "https://app.techrate.com.ua/laptops/gaming?gpu=RTX+5070"
+      },
+      "note": "В ноябре была акция за 5499 zł (−1000 zł). Цель — снова ниже 6500 zł.",
+      "screen_in": 16,
+      "ram_slots": 2,
+      "m2_slots": 2,
+      "slots_confirmed": true,
+      "pros": [
+        "RTX 5070 до 115 Вт, в играх держит ~105 Вт",
+        "14650HX: 16 ядер — запас для 3D и рендера",
+        "OLED QHD+ 165 Гц — лучший экран в подборке"
+      ],
+      "cons": [
+        "Процессор греется до 95 °C в тяжёлых играх",
+        "Шумный на высоких оборотах (~53–56 дБА)",
+        "Глянцевый OLED бликует, есть риск выгорания"
+      ]
+    },
+    {
+      "id": "tuf-f16",
+      "status": "watch",
+      "model": "ASUS TUF Gaming F16 (FX608JPR)",
+      "config": "i7-14650HX · 16 ГБ · 512 ГБ",
+      "gpu": "RTX 5070",
+      "tgp_w": 115,
+      "tgp_confirmed": true,
+      "screen": "16\" IPS WUXGA 165 Гц",
+      "upgrade": "2× SO-DIMM, 2× M.2",
+      "shop": "x-kom (последние штуки)",
+      "price_pln": 7919,
+      "lowest_seen_pln": 5499,
+      "lowest_seen_date": "2026-10-29",
+      "url": "https://www.x-kom.pl/szukaj?q=ASUS%20TUF%20Gaming%20F16%20RTX5070&sort_by=price_asc",
+      "techrate": {
+        "games": 7.8,
+        "work": 7.3,
+        "display": 7.9,
+        "stability": 7.0,
+        "class": "A-B",
+        "name": "ASUS TUF Gaming F16 FX608JPR",
+        "url": "https://app.techrate.com.ua/laptops/gaming?gpu=RTX+5070"
+      },
+      "note": "Брать только по акции около 5500 zł. Сейчас уступает HyperX OMEN 16 и дороже. 14.12: в RTV Euro AGD снят с продажи, в Morele и Komputronik нет в наличии — модель уходит с рынка.",
+      "screen_in": 16,
+      "ram_slots": 2,
+      "m2_slots": 2,
+      "slots_confirmed": true,
+      "pros": [
+        "RTX 5070 до 115 Вт и HX-процессор",
+        "Простой апгрейд: 2× SO-DIMM и 2× M.2"
+      ],
+      "cons": [
+        "Экран IPS WUXGA заметно проще OLED",
+        "Без акции дороже HyperX OMEN 16"
+      ],
+      "auto_status": "нет в продаже у проверенных магазинов (по Skąpiec/Morele)"
+    },
+    {
+      "id": "omen16-outlet",
+      "status": "alt",
+      "model": "HP OMEN 16 (аутлет)",
+      "config": "Ultra 7 255H · 16 ГБ · 1 ТБ",
+      "gpu": "RTX 5070",
+      "tgp_w": null,
+      "tgp_confirmed": false,
+      "screen": "16\" IPS 144 Гц",
+      "upgrade": "2× SO-DIMM, 2× M.2 2280",
+      "shop": "x-kom Outlet",
+      "price_pln": 6110,
+      "lowest_seen_pln": 6110,
+      "lowest_seen_date": "2026-12-09",
+      "url": "https://www.x-kom.pl/szukaj?q=HP%20OMEN%2016%20Ultra%207-255H%20RTX5070&sort_by=price_asc",
+      "techrate": null,
+      "note": "В бюджете, но мощность видеокарты HP не публикует, экран слабее, процессор не HX. Уточнить TGP и экран.",
+      "screen_in": 16,
+      "ram_slots": 2,
+      "m2_slots": 2,
+      "slots_confirmed": true,
+      "pros": [
+        "Единственный вариант в бюджете прямо сейчас"
+      ],
+      "cons": [
+        "Мощность видеокарты HP не публикует",
+        "Процессор не HX, экран 144 Гц попроще",
+        "Аутлет: проверить состояние и гарантию"
+      ]
+    },
+    {
+      "id": "tuf-a16-5070",
+      "status": "top",
+      "model": "ASUS TUF Gaming A16 (FA608UP)",
+      "config": "Ryzen 7 260 · 16 ГБ · 512 ГБ",
+      "gpu": "RTX 5070",
+      "tgp_w": 115,
+      "tgp_confirmed": true,
+      "screen": "16\" IPS FHD+ 165 Гц",
+      "screen_in": 16,
+      "upgrade": "2× SO-DIMM, 2× M.2",
+      "ram_slots": 2,
+      "m2_slots": 2,
+      "slots_confirmed": true,
+      "shop": "Ceneo",
+      "price_pln": 7899,
+      "lowest_seen_pln": 7699,
+      "lowest_seen_date": "2026-12-10",
+      "url": "https://www.ceneo.pl/187586420",
+      "techrate": {
+        "games": 7.9,
+        "work": 7.3,
+        "display": 7.8,
+        "stability": 7.7,
+        "class": "A-B",
+        "name": "ASUS TUF Gaming A16 2025 FA608UP",
+        "url": "https://app.techrate.com.ua/laptops/gaming?gpu=RTX+5070"
+      },
+      "pros": [
+        "RTX 5070 до 115 Вт, MUX и Advanced Optimus",
+        "Лучшая стабильность в подборке (7.7)",
+        "Слоты подтверждены ASUS и LaptopMedia"
+      ],
+      "cons": [
+        "Ryzen 7 260 слабее HX для рендера",
+        "Экран FHD+ — проще OLED у HyperX",
+        "Шумный в режиме Turbo (~54 дБА)"
+      ],
+      "note": "Новая находка. По играм почти как HyperX OMEN 16, но экран и процессор слабее. Интересен со скидкой до ~6500 zł.",
+      "found_date": "2026-12-10",
+      "auto_status": "прежняя цена не подтверждена автоматически; у других магазинов от 7999 zł"
+    },
+    {
+      "id": "tuf-a18-5060",
+      "status": "alt",
+      "model": "ASUS TUF Gaming A18 (FA808UM)",
+      "config": "Ryzen 7 260 · 16 ГБ · 512 ГБ",
+      "gpu": "RTX 5060",
+      "tgp_w": 115,
+      "tgp_confirmed": true,
+      "screen": "18\" IPS QHD+ 240 Гц",
+      "screen_in": 18,
+      "upgrade": "2× SO-DIMM, 2× M.2",
+      "ram_slots": 2,
+      "m2_slots": 2,
+      "slots_confirmed": true,
+      "shop": "RTV Euro AGD",
+      "price_pln": 7799,
+      "lowest_seen_pln": 7799,
+      "lowest_seen_date": "2026-12-14",
+      "url": "https://www.skapiec.pl/site/cat/17/comp/950673978",
+      "techrate": {
+        "games": 7.7,
+        "work": 7.7,
+        "display": 8.9,
+        "stability": 7.5,
+        "class": "A-B",
+        "name": "ASUS TUF Gaming A18 2025 FA808UM",
+        "url": "https://app.techrate.com.ua/laptops/gaming?gpu=RTX+5060"
+      },
+      "pros": [
+        "Большой экран 18\" 2560×1600 240 Гц — удобно для 3D-работы",
+        "RTX 5060 на полные 115 Вт",
+        "Хорошие отзывы владельцев (~4,7/5)"
+      ],
+      "cons": [
+        "RTX 5060 слабее 5070, 8 ГБ видеопамяти",
+        "Тяжёлый — 2,6 кг",
+        "Дороже, чем HyperX с более мощной видеокартой"
+      ],
+      "note": "Новая находка. Самый большой экран, но за эти деньги RTX 5070 выгоднее. Смотреть только при скидке.",
+      "found_date": "2026-12-10"
+    },
+    {
+      "id": "hyperx16-5060",
+      "model": "HyperX OMEN 16 (RTX 5060)",
+      "config": "i7-14650HX · 16 ГБ · 512 ГБ · без Windows (D8ZX6EA)",
+      "tgp_confirmed": false,
+      "screen": "16\" IPS QHD+ 240 Гц",
+      "shop": "Neonet",
+      "price_pln": 5566,
+      "lowest_seen_pln": 5566,
+      "url": "https://www.neonet.pl/p/1520144-laptop-hyperx-omen-16-i7-14650hx-16gb-512-rtx5060-240hz.html",
+      "pros": [
+        "Самый дешёвый подходящий вариант: скидка 1000 zł",
+        "Тот же HX-процессор, что у фаворита",
+        "Матовый экран QHD+ 240 Гц, один слот памяти свободен"
+      ],
+      "cons": [
+        "RTX 5060 слабее 5070",
+        "115 Вт указаны в каталоге, но HP не подтверждает",
+        "Windows покупать отдельно"
+      ],
+      "note": "Акция 15.12: 5566 zł вместо 6566 zł, срок не указан. Перед покупкой спросить в магазине TGP видеокарты. Версия с 2×512 ГБ в x-kom — 5766 zł.",
+      "gpu": "RTX 5060",
+      "tgp_w": 115,
+      "screen_in": 16,
+      "upgrade": "2× SO-DIMM, 2× M.2",
+      "ram_slots": 2,
+      "m2_slots": 2,
+      "slots_confirmed": true,
+      "techrate": null,
+      "lowest_seen_date": "2026-12-15",
+      "found_date": "2026-12-15",
+      "status": "alt"
+    },
+    {
+      "id": "legion-pro5-5060",
+      "model": "Lenovo Legion Pro 5 16IAX10",
+      "config": "Ultra 7 251HX · 16 ГБ · 512 ГБ · без Windows (83F300ASPB)",
+      "tgp_confirmed": true,
+      "screen": "16\" OLED QHD+ 240 Гц",
+      "shop": "elenovo.pl",
+      "price_pln": 6799,
+      "lowest_seen_pln": 6799,
+      "url": "https://elenovo.pl/lenovo-legion-pro-5-16iax10-intel-core-ultra-7-251hx-16-16gb-512gb-ssd",
+      "pros": [
+        "RTX 5060 на 115 Вт и все слоты подтверждены Lenovo",
+        "OLED QHD+ и свежий HX-процессор",
+        "Один слот памяти свободен"
+      ],
+      "cons": [
+        "RTX 5060 слабее 5070",
+        "Lenovo заявляет максимум 32 ГБ памяти",
+        "Глянцевый экран, Windows покупать отдельно"
+      ],
+      "note": "Скидка 2200 zł от цены 8999 zł. В других магазинах дороже: Sferis 6899 zł, Morele около 7375 zł.",
+      "gpu": "RTX 5060",
+      "tgp_w": 115,
+      "screen_in": 16,
+      "upgrade": "2× SO-DIMM, 2× M.2",
+      "ram_slots": 2,
+      "m2_slots": 2,
+      "slots_confirmed": true,
+      "techrate": null,
+      "lowest_seen_date": "2026-12-15",
+      "found_date": "2026-12-15",
+      "status": "alt"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-10-29",
+      "id": "tuf-f16",
+      "price_pln": 5499,
+      "source": "Акция Black Weeks в x-kom (ithardware.pl)"
+    },
+    {
+      "date": "2026-11-21",
+      "id": "hyperx16-16-512",
+      "price_pln": 5499,
+      "source": "Акция в x-kom (lowcygier.pl)"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "hyperx16-16-512",
+      "price_pln": 7499,
+      "source": "x-kom"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "hyperx16-24-1tb",
+      "price_pln": 7599,
+      "source": "Ceneo"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "tuf-f16",
+      "price_pln": 7919,
+      "source": "x-kom"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "omen16-outlet",
+      "price_pln": 6110,
+      "source": "x-kom Outlet"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "hyperx16-16-512",
+      "price_pln": 7499,
+      "source": "Ceneo"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "hyperx16-24-1tb",
+      "price_pln": 7599,
+      "source": "Ceneo"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "tuf-a16-5070",
+      "price_pln": 7699,
+      "source": "Ceneo"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "tuf-a18-5060",
+      "price_pln": 7989,
+      "source": "Ceneo"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "hyperx16-16-512",
+      "price_pln": 7499,
+      "source": "Neonet (7999 zł с Windows, без ОС −500 zł)"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "hyperx16-24-1tb",
+      "price_pln": 7599,
+      "source": "Ceneo (Morele)"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "hyperx16-16-512",
+      "price_pln": 7499,
+      "source": "Ceneo (3 магазина)"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "tuf-f16",
+      "price_pln": 7919,
+      "source": "x-kom"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "omen16-outlet",
+      "price_pln": 6110,
+      "source": "x-kom Outlet"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "tuf-a16-5070",
+      "price_pln": 7899,
+      "source": "Ceneo"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "tuf-a18-5060",
+      "price_pln": 7989,
+      "source": "Ceneo"
+    },
+    {
+      "date": "2026-12-14",
+      "id": "hyperx16-16-512",
+      "price_pln": 7499,
+      "source": "Neonet (7999 zł с Windows, без ОС −500 zł)"
+    },
+    {
+      "date": "2026-12-14",
+      "id": "tuf-a18-5060",
+      "price_pln": 7799,
+      "source": "RTV Euro AGD (промокод до 17.12)"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "hyperx16-24-1tb",
+      "price_pln": 7299,
+      "source": "Morele"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "hyperx16-16-512",
+      "price_pln": 7499,
+      "source": "Neonet, x-kom"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "tuf-f16",
+      "price_pln": 7919,
+      "source": "x-kom"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "tuf-a18-5060",
+      "price_pln": 7799,
+      "source": "RTV Euro AGD (через Skąpiec)"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "hyperx16-5060",
+      "price_pln": 5566,
+      "source": "Neonet (акция −1000 zł)"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "legion-pro5-5060",
+      "price_pln": 6799,
+      "source": "elenovo.pl (акция −2200 zł)"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "hyperx16-24-1tb",
+      "price_pln": 7099,
+      "source": "Автопроверка: Morele"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "hyperx16-16-512",
+      "price_pln": 7499,
+      "source": "Автопроверка: Neonet"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "tuf-a18-5060",
+      "price_pln": 7799,
+      "source": "Автопроверка: RTV Euro AGD"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "hyperx16-5060",
+      "price_pln": 5566,
+      "source": "Автопроверка: Neonet"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "legion-pro5-5060",
+      "price_pln": 6799,
+      "source": "Автопроверка: elenovo.pl"
+    }
+  ],
+  "alerts": [
+    {
+      "date": "2026-12-09",
+      "level": "info",
+      "text": "Старт мониторинга. Акции Black Weeks на HyperX OMEN 16 и ASUS TUF F16 закончились, цены вернулись к 7500–7900 zł."
+    },
+    {
+      "date": "2026-12-10",
+      "level": "info",
+      "text": "Требования обновлены: RTX 5060 и выше от 100 Вт, экран от 16\", 2× SO-DIMM + 2× M.2. Добавлены ASUS TUF A16 (RTX 5070, 7699 zł) и ASUS TUF A18 (RTX 5060, 18\", 7989 zł). HP OMEN MAX 16, Acer Helios Neo 16S и HP OMEN 17 подходят по железу, но в Польше стоят от 10 000 zł."
+    },
+    {
+      "date": "2026-12-14",
+      "level": "info",
+      "text": "ASUS TUF A18 (RTX 5060) в RTV Euro AGD по промокоду до 17.12 — 7799 zł (было 7989). Выше бюджета. ASUS TUF F16 пропадает из магазинов."
+    },
+    {
+      "date": "2026-12-15",
+      "level": "deal",
+      "text": "Lenovo Legion Pro 5 16\" (Ultra 7 251HX, RTX 5060 115 Вт, OLED) — 6799 zł в elenovo.pl, без Windows. В бюджете, мощность и слоты подтверждены Lenovo."
+    },
+    {
+      "date": "2026-12-15",
+      "level": "drop",
+      "text": "HyperX OMEN 16 с RTX 5060 (i7-14650HX, IPS 240 Гц) — 5566 zł в Neonet вместо 6566 zł, без Windows. TGP 115 Вт — по каталогу, HP не подтверждает: уточнить перед покупкой."
+    },
+    {
+      "date": "2026-12-15",
+      "level": "info",
+      "text": "HyperX OMEN 16 с RTX 5070 (24 ГБ/1 ТБ, Windows) в Morele — 7299 zł, было 7599. До цели 6500 zł ещё 799 zł."
+    },
+    {
+      "date": "2026-12-16",
+      "level": "deal",
+      "text": "Lenovo Legion Pro 5 16IAX10 (16 ГБ/512 ГБ) — 6799 zł в elenovo.pl. В бюджете."
+    },
+    {
+      "date": "2026-12-16",
+      "level": "info",
+      "text": "ASUS TUF Gaming F16 (RTX 5060) — 5999 zł в MediaMarkt: ASUS TUF Gaming F16 i5-14450HX/32GB/2TB/Win11 RTX5060 165Hz FX608JMR-RV121W. Это товар с витрины/аутлет — проверить состояние."
+    }
+  ],
+  "bot": {
+    "alerted": {
+      "deal:legion-pro5-5060": 6799,
+      "mkt:ASUS TUF Gaming F16 i5-14450HX/32GB/2TB/Win11 RTX5060 165Hz ": 5999
+    },
+    "last_run": "2026-12-16T09:11+01:00",
+    "last_ok_sources": 6
+  },
+  "market": {
+    "checked_at": "2026-12-16T09:11+01:00",
+    "items": [
+      {
+        "condition": "витрина/аутлет",
+        "family": "ASUS TUF Gaming F16",
+        "confirmed": true,
+        "name": "ASUS TUF Gaming F16 i5-14450HX/32GB/2TB/Win11 RTX5060 165Hz FX608JMR-RV121W",
+        "gpu": "RTX 5060",
+        "screen_in": 16.0,
+        "price_pln": 5999,
+        "shop": "MediaMarkt",
+        "url": "https://www.skapiec.pl/site/cat/17/comp/963652791"
+      },
+      {
+        "condition": "новый",
+        "family": "Lenovo Legion Pro 5 16",
+        "confirmed": true,
+        "name": "Lenovo Legion Pro 5 16IAX10 Ultra 7 251HX / 16 GB / 512 GB / RTX 5060 / 240 Hz 83F300ASPB",
+        "gpu": "RTX 5060",
+        "screen_in": null,
+        "price_pln": 6899,
+        "shop": "Sferis",
+        "url": "https://www.skapiec.pl/site/cat/17/comp/972951999"
+      },
+      {
+        "condition": "новый",
+        "family": "ASUS TUF Gaming A18",
+        "confirmed": true,
+        "name": "ASUS TUF Gaming A18 FA808UM-S8015W AMD Ryzen™ 7 260 (18\") WUXGA 16 GB RAM 512 GB SSD NVIDIA GeForce RTX 5060 Wi-Fi 6E (802.11ax) Windows 11 ",
+        "gpu": "RTX 5060",
+        "screen_in": 18.0,
+        "price_pln": 6998,
+        "shop": "Morele",
+        "url": "https://www.skapiec.pl/site/cat/17/comp/953082072"
+      },
+      {
+        "condition": "новый",
+        "family": "HyperX OMEN 16 (i7/i9 HX)",
+        "confirmed": true,
+        "name": "HyperX OMEN 16-am2004ne / DL7Q5EA / Intel i7 / 16GB / 512GB / RTX 5060 / 16\" 2k 240Hz / Win 11 / Czarny",
+        "gpu": "RTX 5060",
+        "screen_in": 16.0,
+        "price_pln": 6999,
+        "shop": "Empik",
+        "url": "https://www.skapiec.pl/site/cat/17/comp/977066039"
+      },
+      {
+        "condition": "новый",
+        "family": "Lenovo Legion Pro 5 16",
+        "confirmed": true,
+        "name": "Lenovo Legion Pro 5 16ADR10 Ryzen 7 8745HX / 16 GB / 1 TB / RTX 5060 / 165 Hz 83LT009MPB",
+        "gpu": "RTX 5060",
+        "screen_in": null,
+        "price_pln": 7299,
+        "shop": "Morele",
+        "url": "https://www.skapiec.pl/site/cat/17/comp/972952041"
+      },
+      {
+        "condition": "новый",
+        "family": "ASUS TUF Gaming A16",
+        "confirmed": true,
+        "name": "ASUS TUF Gaming A16 Ryzen 7-260/16GB/512 RTX5060 144Hz FA608UMI-R7165",
+        "gpu": "RTX 5060",
+        "screen_in": 16.0,
+        "price_pln": 7299,
+        "shop": "Sferis",
+        "url": "https://www.skapiec.pl/site/cat/17/comp/970298968"
+      },
+      {
+        "condition": "новый",
+        "family": "Acer Predator Helios Neo 16/16S",
+        "confirmed": true,
+        "name": "Acer PREDATOR Helios Neo 16 AI PHN16-73-73V3 16\" Ultra 7-255HX 16GB RAM 1TB SSD GeForce RTX5060 Windows 11 Home NH.QVQEP.001",
+        "gpu": "RTX 5060",
+        "screen_in": 16.0,
+        "price_pln": 7591,
+        "shop": "Media Expert",
+        "url": "https://www.skapiec.pl/site/cat/17/comp/956241459"
+      },
+      {
+        "condition": "новый",
+        "family": "ASUS TUF Gaming A18",
+        "confirmed": true,
+        "name": "ASUS TUF Gaming A18 Ryzen 7-260/16GB/512/Win11 RTX5060 240Hz FA808UM-S9016W",
+        "gpu": "RTX 5060",
+        "screen_in": 18.0,
+        "price_pln": 7799,
+        "shop": "RTV Euro AGD",
+        "url": "https://www.skapiec.pl/site/cat/17/comp/950673978"
+      },
+      {
+        "condition": "новый",
+        "family": "ASUS TUF Gaming A16",
+        "confirmed": true,
+        "name": "ASUS TUF Gaming A16 FA608UMI-R7165W - Ryzen 7 260 16\" 144Hz 16GB 512GB W11H RTX5060",
+        "gpu": "RTX 5060",
+        "screen_in": 16.0,
+        "price_pln": 7899,
+        "shop": "x-kom",
+        "url": "https://www.skapiec.pl/site/cat/17/comp/969693797"
+      },
+      {
+        "condition": "новый",
+        "family": "ASUS TUF Gaming A16",
+        "confirmed": true,
+        "name": "ASUS TUF Gaming A16 FA608UP-R7165W 16\" IPS 165Hz R7-260 16GB RAM 512GB SSD GeForce RTX5070 Windows 11 Home, Funkcje AI FA608UP-R7165W",
+        "gpu": "RTX 5070",
+        "screen_in": 16.0,
+        "price_pln": 7999,
+        "shop": "Sferis",
+        "url": "https://www.skapiec.pl/site/cat/17/comp/952868779"
+      },
+      {
+        "condition": "новый",
+        "family": "HyperX OMEN 16 (Ryzen HX)",
+        "confirmed": false,
+        "name": "HP HyperX Omen 16-ap1020nwx Ryzen 9 9955HX / 16 GB / 1 TB / W11 / RTX 5070 / 165 Hz E14TQEA",
+        "gpu": "RTX 5070",
+        "screen_in": 16.0,
+        "price_pln": 7999,
+        "shop": "Morele",
+        "url": "https://www.skapiec.pl/site/cat/17/comp/975459658"
+      }
+    ]
+  }
+}
