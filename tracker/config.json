@@ -131,6 +131,41 @@
         "/ ?(24|32|40|48|56|64) ?GB",
         "2 ?TB"
       ]
+    },
+    "crosshair16-5070": {
+      "skapiec": [
+        "E14WGK-204XPLY"
+      ],
+      "morele": "E14WGK-204XPLY",
+      "allegro": "E14WGK-204XPLY",
+      "direct": [
+        {
+          "shop": "Neonet",
+          "url": "https://www.neonet.pl/p/1620068-laptop-msi-crosshair-16-hx-i9-14900hx-16gb-1tb-rtx5070-240hz.html"
+        }
+      ],
+      "match": [
+        "E14WGK-204|Crosshair 16 HX.*14900HX.*5070"
+      ],
+      "exclude": [
+        "/ ?(24|32|40|48|56|64) ?GB",
+        "2 ?TB"
+      ]
+    },
+    "nitro18-5070": {
+      "skapiec": [
+        "NH.QYJEP.003"
+      ],
+      "morele": "NH.QYJEP.003",
+      "allegro": "NH.QYJEP.003",
+      "match": [
+        "QYJEP\\.?003|AN18-61.*365.*RTX ?5070"
+      ],
+      "exclude": [
+        "/ ?(24|32|40|48|56|64) ?GB",
+        "2 ?TB",
+        "5070 ?Ti"
+      ]
     }
   },
   "discovery": {
@@ -151,7 +186,9 @@
       "Predator Helios Neo 16",
       "Gigabyte Gaming A16 PRO",
       "MSI Vector 16",
-      "Acer Nitro 16S"
+      "Acer Nitro 16S",
+      "MSI Crosshair 16 HX",
+      "Acer Nitro 18 AI"
     ],
     "families": [
       {
@@ -223,6 +260,16 @@
         "name": "Acer Nitro 16S AI (RTX 5070)",
         "match": "Nitro 16S|AN16S",
         "confirmed": true
+      },
+      {
+        "name": "MSI Crosshair 16 HX",
+        "match": "Crosshair 16.*(E14W|14\\d00HX)",
+        "confirmed": true
+      },
+      {
+        "name": "Acer Nitro 18 AI",
+        "match": "Nitro 18|AN18-61",
+        "confirmed": true
       }
     ],
     "exclude": [
@@ -237,7 +284,8 @@
       "Thin",
       "FX610",
       "FX607",
-      "Nitro V"
+      "Nitro V",
+      "GAMING A1[68] (3[WV]H|GA[68]3H|CWH)|3WHK3"
     ],
     "max_price": 8000,
     "min_gpu": "RTX 5070"
