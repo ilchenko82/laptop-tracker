@@ -1,0 +1,273 @@
+{
+  "_comment": "Настройки автосборщика цен. offers: как искать каждое предложение из data.json. discovery: какие серии ноутбуков проходят требования (поиск новых акций).",
+  "trusted_dealers": [
+    "x-kom",
+    "mediaexpert",
+    "media expert",
+    "mediamarkt",
+    "rtv euro agd",
+    "euro.com.pl",
+    "morele",
+    "komputronik",
+    "neonet",
+    "avans",
+    "sferis",
+    "empik",
+    "electro",
+    "techlord",
+    "oleole",
+    "proline",
+    "vobis",
+    "it-com",
+    "megabajt",
+    "al.to",
+    "notebooki.pl",
+    "lenovo.com",
+    "hp.com",
+    "asus",
+    "elenovo"
+  ],
+  "offers": {
+    "hyperx16-24-1tb": {
+      "skapiec": [
+        "D9SB8EA"
+      ],
+      "morele": "D9SB8EA",
+      "allegro": "D9SB8EA",
+      "match": [
+        "D9SB8EA|am2024nwx"
+      ],
+      "exclude": [
+        "D9SB8EA_",
+        "/ ?(32|40|48|56|64) ?GB",
+        "2 ?TB"
+      ]
+    },
+    "hyperx16-16-512": {
+      "skapiec": [
+        "DG3Y1EA"
+      ],
+      "morele": "DG3Y1EA",
+      "allegro": "DG3Y1EA",
+      "direct": [
+        {
+          "shop": "Neonet",
+          "url": "https://www.neonet.pl/p/1520216-laptop-hyperx-omen-16-i7-14650hx-16gb-512-rtx5070-oled-165hz.html"
+        }
+      ],
+      "match": [
+        "DG3Y1EA|am2025nwx"
+      ],
+      "exclude": [
+        "DG3Y1EA_",
+        "512 ?\\+",
+        "/ ?(24|32|40|48|56|64) ?GB",
+        "2 ?TB",
+        "1 ?TB",
+        "Win"
+      ]
+    },
+    "tuf-f16": {
+      "skapiec": [
+        "FX608JPR"
+      ],
+      "morele": "FX608JPR",
+      "allegro": "FX608JPR",
+      "match": [
+        "FX608JPR"
+      ],
+      "exclude": [
+        "/ ?(24|32|40|48|56|64) ?GB",
+        "2 ?TB",
+        "1 ?TB"
+      ]
+    },
+    "omen16-outlet": {
+      "manual": true,
+      "_note": "Аутлет x-kom — Skąpiec его не показывает, x-kom закрыт от автоматических запросов. Цену обновляет ежедневная проверка Claude."
+    },
+    "tuf-a16-5070": {
+      "skapiec": [
+        "FA608UP"
+      ],
+      "morele": "FA608UP",
+      "allegro": "FA608UP",
+      "match": [
+        "FA608UP"
+      ],
+      "exclude": [
+        "/ ?(24|32|40|48|56|64) ?GB",
+        "2 ?TB",
+        "1 ?TB"
+      ]
+    },
+    "tuf-a18-5060": {
+      "skapiec": [
+        "FA808UM"
+      ],
+      "morele": "FA808UM",
+      "allegro": "FA808UM",
+      "match": [
+        "FA808UM-S9|240 ?Hz"
+      ],
+      "exclude": [
+        "S8015",
+        "WUXGA",
+        "/ ?(24|32|40|48|56|64) ?GB",
+        "2 ?TB",
+        "1 ?TB"
+      ]
+    },
+    "hyperx16-5060": {
+      "skapiec": [
+        "D8ZX6EA"
+      ],
+      "morele": "D8ZX6EA",
+      "allegro": "D8ZX6EA",
+      "direct": [
+        {
+          "shop": "Neonet",
+          "url": "https://www.neonet.pl/p/1520144-laptop-hyperx-omen-16-i7-14650hx-16gb-512-rtx5060-240hz.html"
+        }
+      ],
+      "match": [
+        "D8ZX6EA"
+      ],
+      "exclude": [
+        "D8ZX6EA_",
+        "/ ?(24|32|40|48|56|64) ?GB",
+        "2 ?TB",
+        "1 ?TB"
+      ]
+    },
+    "legion-pro5-5060": {
+      "skapiec": [
+        "83F300ASPB"
+      ],
+      "morele": "83F300ASPB",
+      "allegro": "83F300ASPB",
+      "direct": [
+        {
+          "shop": "elenovo.pl",
+          "url": "https://elenovo.pl/lenovo-legion-pro-5-16iax10-intel-core-ultra-7-251hx-16-16gb-512gb-ssd"
+        }
+      ],
+      "match": [
+        "83F300ASPB"
+      ],
+      "exclude": [
+        "/ ?(24|32|40|48|56|64) ?GB",
+        "2 ?TB",
+        "1 ?TB"
+      ]
+    }
+  },
+  "discovery": {
+    "queries": [
+      "rtx 5070 16",
+      "rtx 5070 ti 16",
+      "rtx 5060 16",
+      "rtx 5080 16",
+      "rtx 5070 18",
+      "rtx 5060 18",
+      "HyperX OMEN 16",
+      "TUF Gaming F16",
+      "TUF Gaming A16",
+      "TUF Gaming A18",
+      "ROG Strix G16",
+      "ROG Strix G18",
+      "Legion Pro 5 16",
+      "Legion Pro 7",
+      "OMEN MAX 16",
+      "Predator Helios Neo 16",
+      "Gigabyte Gaming A16 PRO",
+      "MSI Vector 16"
+    ],
+    "families": [
+      {
+        "name": "HyperX OMEN 16 (i7/i9 HX)",
+        "match": "OMEN 16.*(am20|14650HX|14900HX)|am202\\dnwx",
+        "confirmed": true
+      },
+      {
+        "name": "HyperX OMEN 16 (Ryzen HX)",
+        "match": "OMEN 16.*(ap10|8940HX|9955HX)|ap10\\d\\dnwx",
+        "confirmed": false
+      },
+      {
+        "name": "HP OMEN MAX 16",
+        "match": "OMEN MAX 16",
+        "confirmed": true
+      },
+      {
+        "name": "ASUS TUF Gaming F16",
+        "match": "FX608J",
+        "confirmed": true
+      },
+      {
+        "name": "ASUS TUF Gaming A16",
+        "match": "FA608U",
+        "confirmed": true
+      },
+      {
+        "name": "ASUS TUF Gaming A18",
+        "match": "FA808U",
+        "confirmed": true
+      },
+      {
+        "name": "ASUS ROG Strix G16",
+        "match": "G614[PFJ]|Strix G16",
+        "confirmed": true
+      },
+      {
+        "name": "ASUS ROG Strix G18",
+        "match": "G814[PFJ]|Strix G18",
+        "confirmed": true
+      },
+      {
+        "name": "Lenovo Legion Pro 5 16",
+        "match": "Legion Pro 5",
+        "confirmed": true
+      },
+      {
+        "name": "Lenovo Legion Pro 7 16",
+        "match": "Legion Pro 7",
+        "confirmed": true
+      },
+      {
+        "name": "Acer Predator Helios Neo 16/16S",
+        "match": "Helios Neo 16|PHN16",
+        "confirmed": true
+      },
+      {
+        "name": "Gigabyte Gaming A16 PRO",
+        "match": "Gaming A16 PRO|A16 PRO",
+        "confirmed": false
+      },
+      {
+        "name": "MSI Vector 16 HX",
+        "match": "Vector 16",
+        "confirmed": false
+      }
+    ],
+    "exclude": [
+      "OMEN 15",
+      "OMEN Slim",
+      "LOQ",
+      "Legion 5 15",
+      "15[.,]3",
+      "15[.,]6",
+      "Cyborg",
+      "Katana 15",
+      "Thin",
+      "FX610",
+      "FX607"
+    ],
+    "max_price": 8000
+  },
+  "bad_condition": "(?i)ekspozycj|powystawow|outlet|odnowion|refurb|używan|uzywan|po zwrocie|uszkodz|klasa [bc]\\b|grade [bc]\\b|b-grade|open box",
+  "allegro": {
+    "_note": "Включается, если в секретах GitHub есть ALLEGRO_CLIENT_ID и ALLEGRO_CLIENT_SECRET.",
+    "only_company_sellers": true
+  }
+}

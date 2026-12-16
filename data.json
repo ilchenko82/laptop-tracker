@@ -493,5 +493,18 @@
       "level": "info",
       "text": "HyperX OMEN 16 с RTX 5070 (24 ГБ/1 ТБ, Windows) в Morele — 7299 zł, было 7599. До цели 6500 zł ещё 799 zł."
     }
-  ]
+  ],
+  "bot": {
+    "alerted": {
+      "drop:hyperx16-24-1tb": 7299,
+      "drop:hyperx16-16-512": 7499,
+      "drop:tuf-f16": 7919,
+      "drop:omen16-outlet": 6110,
+      "drop:tuf-a16-5070": 7899,
+      "drop:tuf-a18-5060": 7799,
+      "drop:hyperx16-5060": 5566,
+      "drop:legion-pro5-5060": 6799,
+      "deal:legion-pro5-5060": 6799
+    }
+  }
 }
