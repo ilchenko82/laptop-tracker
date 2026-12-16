@@ -1,0 +1,66 @@
+name: Цены на ноутбук
+
+on:
+  schedule:
+    # примерно каждые 2 часа с 7 до 23 по Варшаве (время в UTC; GitHub может запускать с задержкой до ~30 мин)
+    - cron: '23 6-22/2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: prices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Собрать цены
+        env:
+          ALLEGRO_CLIENT_ID: ${{ secrets.ALLEGRO_CLIENT_ID }}
+          ALLEGRO_CLIENT_SECRET: ${{ secrets.ALLEGRO_CLIENT_SECRET }}
+        run: python tracker/scrape.py
+
+      - name: Сохранить data.json
+        run: |
+          git config user.name "laptop-tracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- data.json; then echo "Без изменений"; exit 0; fi
+          git add data.json
+          git commit -qm "Автообновление цен $(TZ=Europe/Warsaw date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do
+            git push -q origin main && exit 0
+            git pull -q --rebase origin main || { git rebase --abort; git pull -q -X theirs --no-rebase origin main; }
+          done
+          exit 1
+
+      - name: Уведомить (issue в GitHub)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'EOF'
+          import json, os, subprocess
+          ev = json.load(open('tracker/events.json'))['events']
+          important = [e for e in ev if e['level'] in ('deal', 'drop')]
+          if not important:
+              print('Нет важных событий'); raise SystemExit
+          icon = {'deal': '🟢', 'drop': '🔻'}
+          title = icon[important[0]['level']] + ' ' + important[0]['text'][:110]
+          body = '\n'.join(f"- {icon[e['level']]} {e['text']}" for e in important)
+          body += '\n\nСтраница: https://ilchenko82.github.io/laptop-tracker/'
+          body += '\n\n_Создано автосборщиком цен. Закройте issue, когда прочитаете._'
+          repo = os.environ['GITHUB_REPOSITORY']
+          subprocess.run(['gh', 'api', f'repos/{repo}/issues', '-f', f'title={title}', '-f', f'body={body}'], check=True)
+          EOF

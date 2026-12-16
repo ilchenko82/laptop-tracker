@@ -8,7 +8,7 @@
 Запуск: python tracker/scrape.py [--dry-run] [--save-pages DIR]
 Обновляет data.json, пишет новые события в tracker/events.json (для уведомлений).
 """
-import argparse, datetime as dt, html, json, os, re, sys, time, urllib.parse, urllib.request
+import argparse, datetime as dt, html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -86,7 +86,7 @@ def skapiec_offers(comp_url):
     for o in (prod.get('offers') or {}).get('items') or []:
         if o.get('price'):
             res.append({'dealer': (o.get('dealer') or {}).get('name') or '?', 'price': float(o['price']),
-                        'url': comp_url, 'src': 'Skąpiec'})
+                        'url': comp_url, 'src': 'Skąpiec', 'desc': html.unescape(o.get('description') or '')})
     return res
 
 
@@ -111,6 +111,87 @@ def morele_search(query):
         link = re.search(r'href="(https://www\.morele\.net/[^"]*-%s/)"' % it['id'], text)
         res.append({'name': html.unescape(it.get('name', '')), 'dealer': 'Morele', 'price': float(it['price']),
                     'url': link.group(1) if link else url, 'src': 'Morele'})
+    return res
+
+
+# ---------- прямые карточки товара (мета-теги product:price) ----------
+
+def direct_page(url, shop):
+    text = fetch(url)
+    if not text:
+        return []
+    def meta(prop):
+        m = re.search(r'<meta[^>]+property="%s"[^>]+content="([^"]*)"' % re.escape(prop), text) or \
+            re.search(r'<meta[^>]+content="([^"]*)"[^>]+property="%s"' % re.escape(prop), text)
+        return m.group(1) if m else None
+    price = meta('product:sale_price:amount') or meta('product:price:amount')
+    if not price:
+        return []
+    avail = (meta('product:availability') or '') + ' ' + ' '.join(re.findall(r'"availability"\s*:\s*"([^"]+)"', text)[:1])
+    if re.search(r'(?i)outofstock|out of stock|discontinued|soldout', avail):
+        return []
+    cond = meta('product:condition') or 'new'
+    title = (re.search(r'<title[^>]*>([^<]*)', text) or [None, ''])[1]
+    return [{'name': html.unescape(title), 'dealer': shop, 'price': float(price), 'url': url, 'src': shop,
+             'desc': '' if cond == 'new' else 'stan: ' + cond}]
+
+
+# ---------- Allegro (официальный REST API, нужен ключ приложения) ----------
+
+_allegro_token = [None]
+
+
+def allegro_token():
+    if _allegro_token[0] is None:
+        cid, sec = os.environ.get('ALLEGRO_CLIENT_ID'), os.environ.get('ALLEGRO_CLIENT_SECRET')
+        _allegro_token[0] = ''
+        if cid and sec:
+            import base64
+            req = urllib.request.Request('https://allegro.pl/auth/oauth/token?grant_type=client_credentials', method='POST',
+                                         headers={'Authorization': 'Basic ' + base64.b64encode(f'{cid}:{sec}'.encode()).decode()})
+            try:
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    _allegro_token[0] = json.load(r).get('access_token', '')
+            except Exception as e:  # noqa
+                log(f'  ! Allegro: не удалось получить токен: {e}')
+    return _allegro_token[0]
+
+
+ALLEGRO_STATUS = {'enabled': False, 'error': None}
+
+
+def allegro_search(query, conf):
+    tok = allegro_token()
+    if not tok:
+        return []
+    ALLEGRO_STATUS['enabled'] = True
+    url = ('https://api.allegro.pl/offers/listing?' +
+           urllib.parse.urlencode({'phrase': query, 'sort': '+price', 'limit': 40, 'parameter.11323': '11323_1'}))
+    try:
+        time.sleep(DELAY)
+        req = urllib.request.Request(url, headers={'Authorization': 'Bearer ' + tok,
+                                                   'Accept': 'application/vnd.allegro.public.v1+json'})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            d = json.load(r)
+    except urllib.error.HTTPError as e:
+        ALLEGRO_STATUS['error'] = f'HTTP {e.code}: {e.read()[:200].decode("utf-8", "replace")}'
+        return []
+    except Exception as e:  # noqa
+        ALLEGRO_STATUS['error'] = str(e)
+        return []
+    res = []
+    only_co = conf.get('allegro', {}).get('only_company_sellers', True)
+    for it in (d.get('items') or {}).get('promoted', []) + (d.get('items') or {}).get('regular', []):
+        seller = it.get('seller') or {}
+        if only_co and not seller.get('company'):
+            continue
+        try:
+            price = float(it['sellingMode']['price']['amount'])
+        except Exception:
+            continue
+        label = 'Allegro' + (' (Super Sprzedawca)' if seller.get('superSeller') else '')
+        res.append({'name': it.get('name', ''), 'dealer': label, 'price': price,
+                    'url': f"https://allegro.pl/oferta/{it.get('id')}", 'src': 'Allegro', 'desc': ''})
     return res
 
 
@@ -173,7 +254,20 @@ def price_offer(oid, spec, conf):
         for o in morele_search(spec['morele']):
             if matches(o['name'], spec):
                 found.append(o)
-    return [o for o in found if trusted(o['dealer'], conf)]
+    for d in spec.get('direct', []):
+        found.extend(direct_page(d['url'], d['shop']))  # точная карточка товара — без фильтра по названию
+    if spec.get('allegro'):
+        for o in allegro_search(spec['allegro'], conf):
+            if matches(o['name'], spec):
+                found.append(o)
+    bad = re.compile(conf['bad_condition'])
+    ok = []
+    for o in found:
+        if not (trusted(o['dealer'], conf) or o['src'] == 'Allegro'):
+            continue
+        o['bad'] = bool(bad.search(o.get('desc', '') + ' ' + o.get('name', '')))
+        ok.append(o)
+    return ok
 
 
 def discover(conf, tracked_names):
@@ -195,11 +289,12 @@ def discover(conf, tracked_names):
                 continue
             if not it.get('min') or it['min'] > disc['max_price']:
                 continue
+            bad = re.compile(conf['bad_condition'])
             offers = [o for o in skapiec_offers(it['url']) if trusted(o['dealer'], conf)]
             if not offers:
                 continue
             best = min(offers, key=lambda o: o['price'])
-            res.append({'family': fam['name'], 'confirmed': fam['confirmed'], 'name': name[:140], 'gpu': gpu,
+            res.append({'condition': 'витрина/аутлет' if bad.search(best.get('desc', '')) else 'новый','family': fam['name'], 'confirmed': fam['confirmed'], 'name': name[:140], 'gpu': gpu,
                         'screen_in': inch, 'price_pln': round(best['price']), 'shop': shop_name(best['dealer']),
                         'url': it['url']})
     res.sort(key=lambda r: r['price_pln'])
@@ -251,10 +346,27 @@ def main():
             continue
         ok_sources += 1
         o.pop('auto_status', None)
-        best = min(found, key=lambda x: (x['price'], x['src'] != 'Morele'))
-        price = round(best['price'])
+        good = [x for x in found if not x['bad']]
+        bad = [x for x in found if x['bad']]
         old = o.get('price_pln')
-        same = sorted({shop_name(x['dealer']) for x in found if round(x['price']) == price})
+        if bad and (not good or min(bad, key=lambda x: x['price'])['price'] < min(good, key=lambda x: x['price'])['price']):
+            b = min(bad, key=lambda x: x['price'])
+            o['auto_note'] = f"Есть дешевле, но с витрины/аутлет: {round(b['price'])} zł в {shop_name(b['dealer'])}"
+        else:
+            o.pop('auto_note', None)
+        if not good:
+            report['offers'][o['id']] = 'только витрина/аутлет'
+            continue
+        best = min(good, key=lambda x: (x['price'], x['src'] == 'Allegro', x['src'] == 'Skąpiec'))
+        price = round(best['price'])
+        # Цена выросла, а магазин прежней цены нам не виден (например x-kom вне Skąpiec)? Не верим росту.
+        old_shops = [p.strip().lower() for p in re.split(r'[/,(]', o.get('shop', '')) if p.strip()]
+        seen_shops = {shop_name(x['dealer']).lower() for x in good}
+        if old and price > old and not any(any(sh.startswith(s2[:5]) for s2 in seen_shops) for sh in old_shops):
+            report['offers'][o['id']] = f"дешевле {old} zł не найдено ({price} zł), прежний магазин не виден — цену не меняю"
+            o['auto_status'] = f"прежняя цена не подтверждена автоматически; у других магазинов от {price} zł"
+            continue
+        same = sorted({shop_name(x["dealer"]) for x in good if round(x['price']) == price})
         shop = ' / '.join(same[:3])
         report['offers'][o['id']] = f"{price} zł ({shop}); было {old}"
         name = f"{o['model']} ({o['config'].split(' · ')[1]}/{o['config'].split(' · ')[2]})" if o['config'].count(' · ') >= 2 else o['model']
@@ -295,8 +407,10 @@ def main():
             report['errors'].append(f'discovery: {e}')
         for m in market:
             if m['price_pln'] <= budget:
-                lvl = 'deal' if m['confirmed'] else 'info'
+                lvl = 'deal' if m['confirmed'] and m['condition'] == 'новый' else 'info'
                 tail = '' if m['confirmed'] else ' Серия ещё не проверена по TGP/слотам.'
+                if m['condition'] != 'новый':
+                    tail += ' Это товар с витрины/аутлет — проверить состояние.'
                 add_alert(lvl, f"{m['family']} ({m['gpu']}) — {m['price_pln']} zł в {m['shop']}: {m['name'][:90]}.{tail}",
                           f"mkt:{m['name'][:60]}", m['price_pln'])
         data['market'] = {'checked_at': report['checked_at'], 'items': market[:25]}
