@@ -179,6 +179,22 @@
         "2 ?TB",
         "5070 ?Ti"
       ]
+    },
+    "nitro16-5070ti": {
+      "manual": true,
+      "skapiec": [
+        "NH.QZTEP.001"
+      ],
+      "morele": "NH.QZTEP.001",
+      "allegro": "NH.QZTEP.001",
+      "match": [
+        "QZTEP\\.?001|AN16-61.*5070 ?Ti"
+      ],
+      "exclude": [
+        "/ ?(24|32|40|48|56|64) ?GB",
+        "2 ?TB"
+      ],
+      "_note": "manual: цена 7399 zł действует только с промокодом Media Expert, Skąpiec показывает 10 999 zł без кода, и сборщик затёр бы цену. Проверять карточку Media Expert ежедневно; после окончания кода (03.01.2027) убрать manual."
     }
   },
   "discovery": {
@@ -201,7 +217,8 @@
       "MSI Vector 16",
       "Acer Nitro 16S",
       "MSI Crosshair 16 HX",
-      "Acer Nitro 18 AI"
+      "Acer Nitro 18 AI",
+      "Acer Nitro 16 AI"
     ],
     "families": [
       {
@@ -282,6 +299,11 @@
       {
         "name": "Acer Nitro 18 AI",
         "match": "Nitro 18|AN18-61",
+        "confirmed": true
+      },
+      {
+        "name": "Acer Nitro 16 AI (RTX 5070 / 5070 Ti)",
+        "match": "Nitro 16 AI|AN16-61",
         "confirmed": true
       }
     ],
