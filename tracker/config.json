@@ -101,23 +101,6 @@
         "1 ?TB"
       ]
     },
-    "tuf-a18-5060": {
-      "skapiec": [
-        "FA808UM"
-      ],
-      "morele": "FA808UM",
-      "allegro": "FA808UM",
-      "match": [
-        "FA808UM-S9|240 ?Hz"
-      ],
-      "exclude": [
-        "S8015",
-        "WUXGA",
-        "/ ?(24|32|40|48|56|64) ?GB",
-        "2 ?TB",
-        "1 ?TB"
-      ]
-    },
     "hyperx16-5060": {
       "skapiec": [
         "D8ZX6EA"
@@ -160,6 +143,37 @@
         "2 ?TB",
         "1 ?TB"
       ]
+    },
+    "nitro16s-5070": {
+      "skapiec": [
+        "NH.QXKEP.001",
+        "Nitro 16S AI RTX 5070"
+      ],
+      "morele": "NH.QXKEP.001",
+      "allegro": "NH.QXKEP.001",
+      "match": [
+        "QXKEP\\.?001|Nitro 16S.*(RTX ?5070)"
+      ],
+      "exclude": [
+        "/ ?(24|32|40|48|56|64) ?GB",
+        "2 ?TB",
+        "5070 ?Ti"
+      ]
+    },
+    "hyperx16-amd-5070": {
+      "skapiec": [
+        "E14TQEA"
+      ],
+      "morele": "E14TQEA",
+      "allegro": "E14TQEA",
+      "match": [
+        "E14TQEA|ap1020nwx"
+      ],
+      "exclude": [
+        "E14TQEA_",
+        "/ ?(24|32|40|48|56|64) ?GB",
+        "2 ?TB"
+      ]
     }
   },
   "discovery": {
@@ -181,7 +195,8 @@
       "OMEN MAX 16",
       "Predator Helios Neo 16",
       "Gigabyte Gaming A16 PRO",
-      "MSI Vector 16"
+      "MSI Vector 16",
+      "Acer Nitro 16S"
     ],
     "families": [
       {
@@ -248,6 +263,11 @@
         "name": "MSI Vector 16 HX",
         "match": "Vector 16",
         "confirmed": false
+      },
+      {
+        "name": "Acer Nitro 16S AI (RTX 5070)",
+        "match": "Nitro 16S|AN16S",
+        "confirmed": true
       }
     ],
     "exclude": [

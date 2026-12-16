@@ -623,7 +623,10 @@
       "drop:hyperx16-5060": 5566,
       "drop:legion-pro5-5060": 6799,
       "deal:legion-pro5-5060": 6799,
-      "mkt:ASUS TUF Gaming F16 i5-14450HX/32GB/2TB/Win11 RTX5060 165Hz ": 5999
+      "mkt:ASUS TUF Gaming F16 i5-14450HX/32GB/2TB/Win11 RTX5060 165Hz ": 5999,
+      "drop:nitro16s-5070": 6499,
+      "drop:hyperx16-amd-5070": 7999,
+      "deal:nitro16s-5070": 6499
     },
     "last_run": "2026-12-16T09:16+01:00",
     "last_ok_sources": 6
