@@ -35,7 +35,7 @@
         "stability": 7.6,
         "class": "A-B",
         "name": "HP HyperX OMEN 16-am2000",
-        "url": "https://app.techrate.com.ua/laptops/gaming?gpu=RTX+5070"
+        "url": "https://app.techrate.com.ua/laptops/hp-hyperx-omen-16-am2000-c408"
       },
       "note": "7099 zł — без зарядки, с блоком HP 330 Вт в Morele 7299 zł. В карточке Morele указан TGP 85 Вт, но тесты этой серии показывают 112–115 Вт: уточнить перед покупкой. Систематических жалоб на форумах не найдено.",
       "screen_in": 16,
@@ -85,7 +85,8 @@
         "Windows отдельно, в наличии всего 2 шт."
       ],
       "note": "Самая дешёвая новая RTX 5070 на 115 Вт, но не спешить: не меньше пяти владельцев серии AN16S-61 пишут о перезагрузках и зависаниях во сне, BIOS 1.53 не помог. Если брать — сразу проверить сон, пока можно вернуть.",
-      "auto_status": "прежняя цена не подтверждена автоматически; у других магазинов от 7899 zł"
+      "auto_status": "прежняя цена не подтверждена автоматически; у других магазинов от 7899 zł",
+      "techrate_note": "есть Nitro 16S AN16S-61 только с RTX 5070 Ti и Ryzen AI 9 365"
     },
     {
       "id": "hyperx16-16-512",
@@ -109,7 +110,7 @@
         "stability": 7.6,
         "class": "A-B",
         "name": "HP HyperX OMEN 16-am2000",
-        "url": "https://app.techrate.com.ua/laptops/gaming?gpu=RTX+5070"
+        "url": "https://app.techrate.com.ua/laptops/hp-hyperx-omen-16-am2000-c408"
       },
       "note": "В ноябре была акция за 5499 zł. Сейчас версия 24 ГБ/1 ТБ с Windows дешевле — эту брать только при новой акции ниже 6500 zł.",
       "screen_in": 16,
@@ -158,7 +159,8 @@
         "12 ГБ и 115 Вт для этой версии не подтверждены",
         "Очень громкий в режиме Unleashed (~55 дБА)"
       ],
-      "note": "Новая находка: лучший запас на 10 лет, если 12 ГБ видеопамяти подтвердятся — спросить в Morele. 115 Вт Notebookcheck указывает для версии с 8 ГБ. Ждать скидку."
+      "note": "Новая находка: лучший запас на 10 лет, если 12 ГБ видеопамяти подтвердятся — спросить в Morele. 115 Вт Notebookcheck указывает для версии с 8 ГБ. Ждать скидку.",
+      "techrate_note": "есть OMEN 16-ap0000 на Ryzen 9 8940HX с IPS 240 Гц, версии с 9955HX и OLED нет"
     },
     {
       "id": "tuf-a16-5070",
@@ -186,7 +188,7 @@
         "stability": 7.7,
         "class": "A-B",
         "name": "ASUS TUF Gaming A16 2025 FA608UP",
-        "url": "https://app.techrate.com.ua/laptops/gaming?gpu=RTX+5070"
+        "url": "https://app.techrate.com.ua/laptops/asus-tuf-gaming-a16-2025-fa608up-c126"
       },
       "pros": [
         "RTX 5070 до 115 Вт, MUX и Advanced Optimus",
@@ -217,15 +219,7 @@
       "lowest_seen_pln": 5499,
       "lowest_seen_date": "2026-10-29",
       "url": "https://www.x-kom.pl/szukaj?q=ASUS%20TUF%20Gaming%20F16%20RTX5070&sort_by=price_asc",
-      "techrate": {
-        "games": 7.8,
-        "work": 7.3,
-        "display": 7.9,
-        "stability": 7.0,
-        "class": "A-B",
-        "name": "ASUS TUF Gaming F16 FX608JPR",
-        "url": "https://app.techrate.com.ua/laptops/gaming?gpu=RTX+5070"
-      },
+      "techrate": null,
       "note": "Брать только по акции около 5500 zł. Сейчас уступает HyperX OMEN 16 и дороже. 14.12: в RTV Euro AGD снят с продажи, в Morele и Komputronik нет в наличии — модель уходит с рынка.",
       "screen_in": 16,
       "ram_slots": 2,
@@ -239,7 +233,8 @@
         "Экран IPS WUXGA заметно проще OLED",
         "Без акции дороже HyperX OMEN 16"
       ],
-      "auto_status": "не найдено автоматически (Skąpiec/Morele) — проверить в x-kom/Ceneo"
+      "auto_status": "не найдено автоматически (Skąpiec/Morele) — проверить в x-kom/Ceneo",
+      "techrate_note": "есть только TUF F16 FX608JMR с RTX 5060, версии FX608JPR с RTX 5070 нет"
     },
     {
       "id": "omen16-outlet",
@@ -263,7 +258,7 @@
         "stability": 8.1,
         "class": "C",
         "name": "HP OMEN 16-am0000",
-        "url": "https://app.techrate.com.ua/laptops/gaming?gpu=RTX+5070"
+        "url": "https://app.techrate.com.ua/laptops/hp-omen-16-am0000-c383"
       },
       "note": "Аутлет, состояние «очень хорошее», последние штуки. Мощность 115 Вт подтверждена по TechRate. Брать, только если устраивает не новый ноутбук и есть внешний монитор.",
       "screen_in": 16,
@@ -312,7 +307,8 @@
       "techrate": null,
       "lowest_seen_date": "2026-12-15",
       "found_date": "2026-12-15",
-      "status": "alt"
+      "status": "alt",
+      "techrate_note": "есть HyperX OMEN 16-am2000 с RTX 5060, но на Core Ultra 7 и с экраном FHD+ 165 Гц"
     },
     {
       "id": "legion-pro5-5060",
@@ -349,7 +345,7 @@
         "stability": 6.2,
         "class": "A-B",
         "name": "Lenovo Legion Pro 5 16IAX10",
-        "url": "https://app.techrate.com.ua/laptops/gaming?gpu=RTX+5060"
+        "url": "https://app.techrate.com.ua/laptops/lenovo-legion-pro-5-16iax10-c189"
       },
       "lowest_seen_date": "2026-12-15",
       "found_date": "2026-12-15",

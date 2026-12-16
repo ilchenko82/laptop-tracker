@@ -109,6 +109,7 @@
   .note{font-size:13px;color:var(--ink-2);margin:10px 0 0}
   .minline{font-size:12.5px;color:var(--ink-3);margin-top:8px}
   .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .trmiss{font-size:13px;color:var(--ink-3);margin:8px 0 0}
   .btn{display:inline-flex;align-items:center;gap:6px;font:800 13.5px/1 var(--font);text-decoration:none;padding:11px 14px;border-radius:11px}
   .btn.main{background:var(--accent);color:#fff} .btn.main:hover{background:#ff7f3a}
   .btn.ghost{background:var(--card-2);color:var(--ink-2);border:1px solid var(--line)}
@@ -369,7 +370,8 @@
       var acts = el('div', 'acts'); var u = safe(o.url);
       if(u){ var a = el('a', 'btn main', 'Открыть в ' + o.shop.replace(/\s*\(.*\)/,'').split(' / ')[0] + ' →'); a.href = u; a.target = '_blank'; a.rel = 'noopener'; acts.appendChild(a); }
       var tu = o.techrate && safe(o.techrate.url);
-      if(tu){ var t = el('a', 'btn ghost', 'Оценка в TechRate'); t.href = tu; t.target = '_blank'; t.rel = 'noopener'; t.title = o.techrate.name || ''; acts.appendChild(t); }
+      if(tu && /\/laptops\/[a-z0-9-]+-c\d+/.test(tu)){ var t = el('a', 'btn ghost', 'Эта модель в TechRate ↗'); t.href = tu; t.target = '_blank'; t.rel = 'noopener'; t.title = o.techrate.name || ''; acts.appendChild(t); }
+      else more.appendChild(el('p', 'trmiss', 'Этой модели нет в TechRate' + (o.techrate_note ? ': ' + o.techrate_note : '') + '.'));
       more.appendChild(acts);
       row.appendChild(more);
 
