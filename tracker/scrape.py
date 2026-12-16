@@ -267,6 +267,11 @@ def price_offer(oid, spec, conf):
         o['mp'] = o['src'] != 'Allegro' and 'allegro' in o['dealer'].lower()
         if not (trusted(o['dealer'], conf) or o['src'] == 'Allegro' or o['mp']):
             continue
+        # распродано в магазине, но сравнение цен ещё показывает старую цену (список ведёт Claude вручную)
+        if any(ig['dealer'] in o['dealer'].lower() and round(o['price']) == ig['price']
+               and dt.datetime.now(TZ).date().isoformat() <= ig['until'] for ig in spec.get('ignore', [])):
+            log(f"  - {oid}: пропускаю {o['dealer']} {o['price']} — отмечено как распродано")
+            continue
         o['bad'] = bool(bad.search(o.get('desc', '') + ' ' + o.get('name', '')))
         ok.append(o)
     return ok

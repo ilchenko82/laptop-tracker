@@ -176,11 +176,11 @@
       "ram_slots": 2,
       "m2_slots": 2,
       "slots_confirmed": true,
-      "shop": "RTV Euro AGD",
-      "price_pln": 5999,
-      "lowest_seen_pln": 5999,
-      "lowest_seen_date": "2026-12-16",
-      "url": "https://www.skapiec.pl/site/red/228/952868779/363122859?rc=9",
+      "shop": "Ceneo",
+      "price_pln": 7899,
+      "lowest_seen_pln": 7699,
+      "lowest_seen_date": "2026-12-10",
+      "url": "https://www.ceneo.pl/187586420",
       "techrate": {
         "games": 7.9,
         "work": 7.3,
@@ -327,7 +327,7 @@
       "price_pln": 7499,
       "lowest_seen_pln": 7499,
       "lowest_seen_date": "2026-12-16",
-      "url": "https://www.skapiec.pl/site/red/228/952332026/357497627?rc=2",
+      "url": "https://www.euro.com.pl/laptopy-i-netbooki/acer-laptop-nitro-r9ai-18-16gb-1tb-5070-nos.bhtml",
       "found_date": "2026-12-16",
       "techrate": null,
       "techrate_note": "есть Nitro 18 AN18-61 только с RTX 5060",
@@ -522,8 +522,8 @@
     {
       "date": "2026-12-16",
       "id": "tuf-a16-5070",
-      "price_pln": 5999,
-      "source": "Автопроверка: RTV Euro AGD"
+      "price_pln": 7899,
+      "source": "Ceneo"
     },
     {
       "date": "2026-12-16",
@@ -632,16 +632,6 @@
       "date": "2026-12-16",
       "level": "info",
       "text": "Новая модель: Acer Nitro 18 AI (18\" QHD+, RTX 5070 115 Вт, Ryzen AI 9 365) — 7499 zł в RTV Euro AGD по промокоду со страницы товара, до 04.01."
-    },
-    {
-      "date": "2026-12-16",
-      "level": "drop",
-      "text": "ASUS TUF Gaming A16 (FA608UP) (16 ГБ/512 ГБ): 7899 → 5999 zł в RTV Euro AGD (−24%)."
-    },
-    {
-      "date": "2026-12-16",
-      "level": "deal",
-      "text": "ASUS TUF Gaming A16 (FA608UP) (16 ГБ/512 ГБ) — 5999 zł в RTV Euro AGD. Ниже цели 6500 zł — можно брать."
     }
   ],
   "bot": {
@@ -650,7 +640,7 @@
       "drop:hyperx16-16-512": 7499,
       "drop:tuf-f16": 7919,
       "drop:omen16-outlet": 6110,
-      "drop:tuf-a16-5070": 5999,
+      "drop:tuf-a16-5070": 7899,
       "drop:tuf-a18-5060": 7799,
       "drop:hyperx16-5060": 5566,
       "drop:legion-pro5-5060": 6799,
@@ -658,8 +648,7 @@
       "mkt:ASUS TUF Gaming F16 i5-14450HX/32GB/2TB/Win11 RTX5060 165Hz ": 5999,
       "drop:nitro16s-5070": 6499,
       "drop:hyperx16-amd-5070": 7999,
-      "deal:nitro16s-5070": 6499,
-      "deal:tuf-a16-5070": 5999
+      "deal:nitro16s-5070": 6499
     },
     "last_run": "2026-12-16T12:22+01:00",
     "last_ok_sources": 7,
