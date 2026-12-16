@@ -86,7 +86,7 @@ def skapiec_offers(comp_url):
     for o in (prod.get('offers') or {}).get('items') or []:
         if o.get('price'):
             res.append({'dealer': (o.get('dealer') or {}).get('name') or '?', 'price': float(o['price']),
-                        'url': comp_url, 'src': 'Skąpiec', 'desc': html.unescape(o.get('description') or '')})
+                        'url': o.get('url') or comp_url, 'src': 'Skąpiec', 'desc': html.unescape(o.get('description') or '')})
     return res
 
 
@@ -263,7 +263,9 @@ def price_offer(oid, spec, conf):
     bad = re.compile(conf['bad_condition'])
     ok = []
     for o in found:
-        if not (trusted(o['dealer'], conf) or o['src'] == 'Allegro'):
+        # Allegro через Skąpiec: продавец неизвестен — учитываем отдельно, без сигнала «брать»
+        o['mp'] = o['src'] != 'Allegro' and 'allegro' in o['dealer'].lower()
+        if not (trusted(o['dealer'], conf) or o['src'] == 'Allegro' or o['mp']):
             continue
         o['bad'] = bool(bad.search(o.get('desc', '') + ' ' + o.get('name', '')))
         ok.append(o)
@@ -348,9 +350,23 @@ def main():
             continue
         ok_sources += 1
         o.pop('auto_status', None)
+        mp = [x for x in found if x['mp'] and not x['bad']]
+        found = [x for x in found if not x['mp']]
         good = [x for x in found if not x['bad']]
         bad = [x for x in found if x['bad']]
         old = o.get('price_pln')
+        if mp:
+            m = min(mp, key=lambda x: x['price'])
+            mprice = round(m['price'])
+            ref = min([x['price'] for x in good] + [old or 10 ** 9])
+            if mprice < ref * 0.97:
+                o['allegro_note'] = f"На Allegro от {mprice} zł (продавец не проверен): {m['url']}"
+                add_alert('info', f"{o['model']}: на Allegro от {mprice} zł — проверить продавца и комплектацию.",
+                          f"mp:{o['id']}", mprice)
+            else:
+                o.pop('allegro_note', None)
+        else:
+            o.pop('allegro_note', None)
         if bad and (not good or min(bad, key=lambda x: x['price'])['price'] < min(good, key=lambda x: x['price'])['price']):
             b = min(bad, key=lambda x: x['price'])
             o['auto_note'] = f"Есть дешевле, но с витрины/аутлет: {round(b['price'])} zł в {shop_name(b['dealer'])}"
