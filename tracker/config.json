@@ -104,15 +104,15 @@
         {
           "dealer": "euro",
           "price": 5999,
-          "until": "2026-12-18"
+          "until": "2026-12-20"
         },
         {
           "dealer": "oleole",
           "price": 5999,
-          "until": "2026-12-18"
+          "until": "2026-12-20"
         }
       ],
-      "_note": "ignore: 16.12 в RTV Euro AGD/OleOle товар распродан, но Skąpiec и Ceneo показывают 5999 zł. Проверять карточку магазина ежедневно: не в наличии — продлить until, появился — убрать ignore."
+      "_note": "ignore: 16.12 в RTV Euro AGD/OleOle товар распродан, но Skąpiec и Ceneo показывают 5999 zł; 17.12 на карточке RTV (https://www.euro.com.pl/laptopy-i-netbooki/asus-laptop-asus-tuf-a16-r7-64-512-5070-w11.bhtml) «tymczasowo niedostępny». Проверять карточку магазина ежедневно: не в наличии — продлить until, появился — убрать ignore."
     },
     "nitro16s-5070": {
       "skapiec": [
