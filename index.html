@@ -127,6 +127,13 @@
   .chart svg{display:block;width:100%;height:auto}
   .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--ink-2);margin-top:8px}
   .legend i{display:inline-block;width:12px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+  .legend button{all:unset;cursor:pointer;border-radius:6px;padding:2px 4px;margin:-2px -4px}
+  .legend button:hover,.legend button:focus-visible{color:var(--ink);background:var(--line)}
+  .legend .gone{opacity:.55}
+  .tip.pin{pointer-events:auto;cursor:pointer}
+  .tip em{display:block;font-style:normal;color:#ffb27a;margin-top:3px}
+  .row{scroll-margin-top:12px}
+  .row.flash{outline:2px solid var(--accent);outline-offset:3px;transition:outline-color 1.2s}
   .tip{position:absolute;pointer-events:none;background:#000;color:#fff;border-radius:8px;padding:6px 9px;font-size:12px;display:none;max-width:240px;z-index:2}
   .need{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
   .need li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13px;color:var(--ink-2)}
@@ -322,7 +329,7 @@
     list.sort(function(a,b){ return (order[a.status]-order[b.status]) || (a.price_pln-b.price_pln); });
     var box = document.getElementById('list'); box.replaceChildren();
     list.forEach(function(o){
-      var row = el('article', 'row ' + o.status + (openIds[o.id] ? ' open' : ''));
+      var row = el('article', 'row ' + o.status + (openIds[o.id] ? ' open' : '')); row.id = 'm-' + o.id;
       var sum = el('button', 'sum'); sum.type = 'button'; sum.setAttribute('aria-expanded', openIds[o.id] ? 'true' : 'false');
       var cls = el('div', 'cls'); cls.appendChild(el('i')); var cl = (o.techrate && o.techrate['class']) || '—'; cls.appendChild(el('b', null, cl.replace(/[\/-]/, '\n'))); sum.appendChild(cls);
 
@@ -384,6 +391,20 @@
     if(!list.length){ var p = el('p', 'noscore', 'Под этот фильтр сейчас ничего нет.'); p.style.padding = '16px'; box.appendChild(p); }
   }
 
+  // к карточке модели в списке выше: сбросить фильтр, если она скрыта, раскрыть и прокрутить
+  function goTo(id){
+    if(!D.offers.some(function(o){ return o.id === id; })) return;
+    if(!document.getElementById('m-' + id)){
+      filter = 'all';
+      document.querySelectorAll('#bar button').forEach(function(x){ x.setAttribute('aria-pressed', x.getAttribute('data-f') === 'all' ? 'true' : 'false'); });
+    }
+    openIds[id] = true; drawList();
+    var row = document.getElementById('m-' + id); if(!row) return;
+    row.scrollIntoView({behavior:'smooth', block:'start'});
+    row.classList.add('flash'); setTimeout(function(){ row.classList.remove('flash'); }, 1600);
+    var b = row.querySelector('.sum'); if(b) b.focus({preventScroll:true});
+  }
+
   function drawChart(){
     var svg = document.getElementById('chart-svg'), box = document.getElementById('chart');
     var W = Math.max(280, box.clientWidth - 32), H = W < 500 ? 220 : 270, m = {t:14, r:10, b:26, l:46};
@@ -441,20 +462,30 @@
         dot.style.cursor = 'pointer';
         var show = function(){
           tip.textContent = (names[id] || id) + ': ' + zl(h.p) + ', ' + day(h.date) + (h.src ? ' (' + h.src + ')' : '');
+          tip.dataset.id = id;
+          if(names[id]){ var em = el('em'); em.textContent = 'Нажмите — к описанию модели ↑'; tip.appendChild(em); }
           tip.style.display = 'block';
           var bx = box.getBoundingClientRect(), sx = svg.getBoundingClientRect(), k2 = sx.width / W;
           var left = sx.left - bx.left + X(h.t) * k2, top = sx.top - bx.top + Y(h.p) * k2 - tip.offsetHeight - 10;
           tip.style.left = Math.max(6, Math.min(left - tip.offsetWidth/2, box.clientWidth - tip.offsetWidth - 6)) + 'px';
           tip.style.top = Math.max(4, top) + 'px';
         };
-        var hide = function(){ tip.style.display = 'none'; };
-        dot.addEventListener('mouseenter', show); dot.addEventListener('focus', show); dot.addEventListener('click', show);
+        var hide = function(){ if(!tip.classList.contains('pin')) tip.style.display = 'none'; };
+        dot.addEventListener('mouseenter', show); dot.addEventListener('focus', show);
+        dot.addEventListener('click', function(e){ e.stopPropagation(); show(); tip.classList.add('pin'); });
         dot.addEventListener('mouseleave', hide); dot.addEventListener('blur', hide);
       });
-      var li = el('span'); var sw = el('i'); sw.style.background = c; li.appendChild(sw); li.appendChild(document.createTextNode(names[id] || id)); leg.appendChild(li);
+      var li = el(names[id] ? 'button' : 'span', names[id] ? '' : 'gone'); var sw = el('i'); sw.style.background = c; li.appendChild(sw); li.appendChild(document.createTextNode(names[id] || id + ' (снята)'));
+      if(names[id]){ li.type = 'button'; li.title = 'К описанию модели'; li.addEventListener('click', function(){ goTo(id); }); }
+      leg.appendChild(li);
     });
   }
 
+  (function(){
+    var tip = document.getElementById('tip');
+    tip.addEventListener('click', function(e){ e.stopPropagation(); var id = tip.dataset.id; tip.classList.remove('pin'); tip.style.display = 'none'; if(id) goTo(id); });
+    document.addEventListener('click', function(){ if(tip.classList.contains('pin')){ tip.classList.remove('pin'); tip.style.display = 'none'; } });
+  })();
   document.getElementById('summary').addEventListener('click', function(){ this.classList.toggle('full'); });
   document.getElementById('bar').addEventListener('click', function(e){
     var b = e.target.closest('button'); if(!b) return;
