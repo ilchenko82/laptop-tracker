@@ -342,47 +342,6 @@
         "Шумный в Turbo (~59 дБА), Windows отдельно"
       ],
       "note": "7499 zł — только в RTV Euro AGD с промокодом RLD091203012027C5 со страницы товара, до 04.01.2027; там без кода 9299 zł, в x-kom 8899 zł. Имеет смысл, если нужен большой экран и ноутбук редко выносят из дома."
-    },
-    {
-      "id": "nitro16-5070ti",
-      "status": "alt",
-      "model": "Acer Nitro 16 AI (AN16-61)",
-      "config": "Ryzen AI 7 350 · 16 ГБ · 1 ТБ · Windows 11 (NH.QZTEP.001)",
-      "gpu": "RTX 5070 Ti",
-      "tgp_w": 115,
-      "tgp_confirmed": true,
-      "screen": "16\" IPS QHD+ 180 Гц",
-      "screen_in": 16,
-      "upgrade": "2× SO-DIMM, 2× M.2",
-      "ram_slots": 2,
-      "m2_slots": 2,
-      "slots_confirmed": true,
-      "shop": "Media Expert",
-      "price_pln": 11000,
-      "lowest_seen_pln": 7399,
-      "lowest_seen_date": "2026-12-16",
-      "url": "https://www.mediaexpert.pl/komputery-i-tablety/laptopy-i-ultrabooki/laptopy/laptop-acer-nitro-an16-61-16-ips-180hz-ryzen-ai-7-350-16gb-ram-1tb-ssd-geforce-rtx5070ti-dlss-4-windows-11-home",
-      "found_date": "2026-12-16",
-      "techrate": {
-        "games": 8.5,
-        "work": 7.9,
-        "display": 8.4,
-        "stability": 8.4,
-        "class": "A-B",
-        "name": "Acer Nitro 16 AI AN16-61",
-        "url": "https://app.techrate.com.ua/laptops/acer-nitro-16-ai-an16-61-c384"
-      },
-      "pros": [
-        "RTX 5070 Ti: 12 ГБ видеопамяти вместо 8",
-        "Матовый QHD+ 180 Гц, 100% sRGB",
-        "Windows 11 и зарядка в комплекте, батарея 90 Вт·ч"
-      ],
-      "cons": [
-        "Ryzen AI 7 350 (8 ядер) слабее HX в рендере",
-        "Акция закончилась: сейчас ~11 000 zł",
-        "В Turbo шумный, жалобы на выход из сна"
-      ],
-      "note": "18.12 промокод Media Expert на эту модель больше не действует: 10 999,99 zł, у других магазинов на Ceneo не дешевле. Минимум был 7399 zł с кодом (16.12). Держим в списке на случай новой акции. TechRate: тот же вариант (5070 Ti 115 Вт, Ryzen AI 7 350, QHD+ 180 Гц) — игры 8.5, подтверждены 2×SO-DIMM и 2×M.2."
     }
   ],
   "history": [
@@ -766,6 +725,11 @@
       "date": "2026-12-18",
       "level": "info",
       "text": "Acer Nitro 16 AI с RTX 5070 Ti: акция в Media Expert закончилась — снова 10 999 zł вместо 7399 zł с кодом. В TechRate у этой версии игры 8.5."
+    },
+    {
+      "date": "2026-12-18",
+      "level": "info",
+      "text": "Acer Nitro 16 AI с RTX 5070 Ti убран из подборки: акция Media Expert закончилась, сейчас 10 999–11 299 zł — далеко за бюджетом. Новых подходящих акций на 16\" с RTX 5070 и выше сегодня не найдено."
     }
   ],
   "bot": {

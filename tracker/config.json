@@ -179,22 +179,6 @@
         "2 ?TB",
         "5070 ?Ti"
       ]
-    },
-    "nitro16-5070ti": {
-      "manual": true,
-      "skapiec": [
-        "NH.QZTEP.001"
-      ],
-      "morele": "NH.QZTEP.001",
-      "allegro": "NH.QZTEP.001",
-      "match": [
-        "QZTEP\\.?001|AN16-61.*5070 ?Ti"
-      ],
-      "exclude": [
-        "/ ?(24|32|40|48|56|64) ?GB",
-        "2 ?TB"
-      ],
-      "_note": "manual: цена 7399 zł действует только с промокодом Media Expert, Skąpiec показывает 10 999 zł без кода, и сборщик затёр бы цену. Проверять карточку Media Expert ежедневно; после окончания кода (03.01.2027) убрать manual."
     }
   },
   "discovery": {
