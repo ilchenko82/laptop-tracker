@@ -396,7 +396,17 @@
     if(t0 === t1){ t0 -= 7*864e5; t1 += 864e5; }
     var ps = hist.map(function(h){ return h.p; }).concat([D.alert_pln, D.budget_pln]);
     var y0 = Math.floor((Math.min.apply(null, ps) - 200) / 500) * 500, y1 = Math.ceil((Math.max.apply(null, ps) + 200) / 500) * 500;
-    var X = function(t){ return m.l + (t - t0) / (t1 - t0) * (W - m.l - m.r); }, Y = function(v){ return m.t + (1 - (v - y0) / (y1 - y0)) * (H - m.t - m.b); };
+    // Ось времени: свежие цены (с 1-го числа месяца, который был 2 недели назад) — 5/6 ширины, линейно;
+    // всё, что раньше, — 1/6 ширины, сжатие растёт к старым датам (логарифм).
+    var dref = new Date(t1 - 14*864e5), tb = +new Date(dref.getFullYear(), dref.getMonth(), 1, 0, 0, 0);
+    var fresh = hist.filter(function(h){ return h.t >= tb; }).map(function(h){ return h.t; });
+    if(fresh.length) tb = Math.max(tb, Math.min.apply(null, fresh) - 864e5 / 2); // без пустого места до первой свежей цены
+    var split = t0 < tb && t1 > tb, PW = W - m.l - m.r, OLD = split ? PW / 6 : 0, DAYS = (tb - t0) / 864e5;
+    var X = function(t){
+      if(!split) return m.l + (t - t0) / (t1 - t0) * PW;
+      if(t >= tb) return m.l + OLD + (t - tb) / (t1 - tb) * (PW - OLD);
+      return m.l + OLD * (1 - Math.log(1 + (tb - t) / 864e5) / Math.log(1 + DAYS));
+    }, Y = function(v){ return m.t + (1 - (v - y0) / (y1 - y0)) * (H - m.t - m.b); };
     sv(svg, 'rect', {x:m.l, y:Y(D.alert_pln), width:W-m.l-m.r, height:Y(y0)-Y(D.alert_pln), fill:'rgba(95,194,122,.08)'});
     var step = (y1 - y0) > 3000 ? 1000 : 500;
     for(var v = y0; v <= y1; v += step){
@@ -404,10 +414,20 @@
       sv(svg, 'text', {x:m.l-8, y:Y(v)+4, 'text-anchor':'end', 'font-size':11, fill:'var(--ink-3)', 'font-family':'Manrope, system-ui'}, v.toLocaleString('pl-PL'));
     }
     sv(svg, 'line', {x1:m.l, x2:W-m.r, y1:Y(D.budget_pln), y2:Y(D.budget_pln), stroke:'var(--mid)', 'stroke-dasharray':'4 4', 'stroke-width':1.5});
-    sv(svg, 'text', {x:m.l+6, y:Y(D.budget_pln)-6, 'font-size':11, 'font-weight':700, fill:'var(--mid)', 'font-family':'Manrope, system-ui'}, 'бюджет');
-    sv(svg, 'text', {x:m.l+6, y:Y(D.alert_pln)+15, 'font-size':11, 'font-weight':700, fill:'var(--good)', 'font-family':'Manrope, system-ui'}, 'зона «брать»');
-    var n = W < 500 ? 3 : 5;
-    for(var i = 0; i <= n; i++){ var t = t0 + (t1 - t0) * i / n; sv(svg, 'text', {x:X(t), y:H-6, 'text-anchor': i===0 ? 'start' : i===n ? 'end' : 'middle', 'font-size':11, fill:'var(--ink-3)', 'font-family':'Manrope, system-ui'}, new Date(t).toLocaleDateString('ru-RU', {day:'numeric', month:'short'})); }
+    sv(svg, 'text', {x:m.l+OLD+6, y:Y(D.budget_pln)-6, 'font-size':11, 'font-weight':700, fill:'var(--mid)', 'font-family':'Manrope, system-ui'}, 'бюджет');
+    sv(svg, 'text', {x:m.l+OLD+6, y:Y(D.alert_pln)+15, 'font-size':11, 'font-weight':700, fill:'var(--good)', 'font-family':'Manrope, system-ui'}, 'зона «брать»');
+    var n = W < 500 ? 3 : 5, ticks = [];
+    if(split){
+      sv(svg, 'rect', {x:m.l, y:m.t, width:OLD, height:H-m.t-m.b, fill:'var(--line)', opacity:.35});
+      sv(svg, 'line', {x1:m.l+OLD, x2:m.l+OLD, y1:m.t, y2:H-m.b, stroke:'var(--ink-3)', 'stroke-dasharray':'3 4', opacity:.6});
+      if(OLD >= 80) sv(svg, 'text', {x:m.l+OLD/2, y:m.t+12, 'text-anchor':'middle', 'font-size':10, fill:'var(--ink-3)', 'font-family':'Manrope, system-ui'}, 'раньше, сжато');
+      if(OLD >= 90) ticks.push([t0, 'start']);
+      for(var i = 0; i < n; i++) ticks.push([tb + (t1 - tb) * i / n, OLD >= 90 || i ? 'middle' : 'start']);
+      ticks.push([t1, 'end']);
+    } else {
+      for(var i = 0; i <= n; i++) ticks.push([t0 + (t1 - t0) * i / n, i===0 ? 'start' : i===n ? 'end' : 'middle']);
+    }
+    ticks.forEach(function(k){ sv(svg, 'text', {x:X(k[0]), y:H-6, 'text-anchor':k[1], 'font-size':11, fill:'var(--ink-3)', 'font-family':'Manrope, system-ui'}, new Date(k[0]).toLocaleDateString('ru-RU', {day:'numeric', month:'short'})); });
     var tip = document.getElementById('tip'), leg = document.getElementById('legend'); leg.replaceChildren();
     ids.forEach(function(id, k){
       var c = LINE[k % LINE.length];
