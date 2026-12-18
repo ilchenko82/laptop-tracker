@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T00:41+01:00",
+  "updated_at": "2026-12-18T12:40+01:00",
   "budget_pln": 6800,
   "alert_pln": 6500,
   "eur_pln_note": "1600 € ≈ 6800 zł",
@@ -358,13 +358,20 @@
       "m2_slots": 2,
       "slots_confirmed": true,
       "shop": "Media Expert",
-      "price_pln": 7399,
+      "price_pln": 11000,
       "lowest_seen_pln": 7399,
       "lowest_seen_date": "2026-12-16",
       "url": "https://www.mediaexpert.pl/komputery-i-tablety/laptopy-i-ultrabooki/laptopy/laptop-acer-nitro-an16-61-16-ips-180hz-ryzen-ai-7-350-16gb-ram-1tb-ssd-geforce-rtx5070ti-dlss-4-windows-11-home",
       "found_date": "2026-12-16",
-      "techrate": null,
-      "techrate_note": "проверка 16.12 не удалась — сайт рейтинга не открылся, посмотреть ещё раз",
+      "techrate": {
+        "games": 8.5,
+        "work": 7.9,
+        "display": 8.4,
+        "stability": 8.4,
+        "class": "A-B",
+        "name": "Acer Nitro 16 AI AN16-61",
+        "url": "https://app.techrate.com.ua/laptops/acer-nitro-16-ai-an16-61-c384"
+      },
       "pros": [
         "RTX 5070 Ti: 12 ГБ видеопамяти вместо 8",
         "Матовый QHD+ 180 Гц, 100% sRGB",
@@ -372,10 +379,10 @@
       ],
       "cons": [
         "Ryzen AI 7 350 (8 ядер) слабее HX в рендере",
-        "Выше бюджета на ~600 zł",
-        "Независимых тестов шума и нагрева не найдено"
+        "Акция закончилась: сейчас ~11 000 zł",
+        "В Turbo шумный, жалобы на выход из сна"
       ],
-      "note": "7399 zł — только с промокодом L1612-030127 со страницы товара, до 03.01.2027 или пока есть коды; 16.12 оставалось 11 шт. Без кода 10 999 zł. Раньше бывал и дешевле: 7049 zł в RTV Euro AGD. Второй слот M.2 указан в каталогах магазинов, в спецификации Acer числа слотов нет. Acer официально заявляет максимум 32 ГБ ОЗУ. У родственной серии 16S есть жалобы на сбои во сне — проверить сон в первые дни."
+      "note": "18.12 промокод Media Expert на эту модель больше не действует: 10 999,99 zł, у других магазинов на Ceneo не дешевле. Минимум был 7399 zł с кодом (16.12). Держим в списке на случай новой акции. TechRate: тот же вариант (5070 Ti 115 Вт, Ryzen AI 7 350, QHD+ 180 Гц) — игры 8.5, подтверждены 2×SO-DIMM и 2×M.2."
     }
   ],
   "history": [
@@ -666,6 +673,12 @@
       "id": "nitro18-5070",
       "price_pln": 8899,
       "source": "Автопроверка: x-kom"
+    },
+    {
+      "date": "2026-12-18",
+      "id": "nitro16-5070ti",
+      "price_pln": 11000,
+      "source": "Media Expert"
     }
   ],
   "alerts": [
@@ -748,6 +761,11 @@
       "date": "2026-12-17",
       "level": "info",
       "text": "ASUS TUF A16 с RTX 5070 — от 6999 zł на Allegro (фирма, Super Sprzedawca); в магазинах от 8299 zł. В RTV Euro AGD, где был по 5999 zł, товара по-прежнему нет. До цели 6500 zł ещё 499 zł."
+    },
+    {
+      "date": "2026-12-18",
+      "level": "info",
+      "text": "Acer Nitro 16 AI с RTX 5070 Ti: акция в Media Expert закончилась — снова 10 999 zł вместо 7399 zł с кодом. В TechRate у этой версии игры 8.5."
     }
   ],
   "bot": {
