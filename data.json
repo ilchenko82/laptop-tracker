@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:45+01:00",
+  "updated_at": "2026-12-19T13:30+01:00",
   "budget_pln": 6800,
   "alert_pln": 6500,
   "eur_pln_note": "1600 € ≈ 6800 zł",
@@ -11,7 +11,7 @@
     "Игры + инженерная 3D-графика, запас на годы",
     "Бюджет 1000–1600 € (до ~6800 zł), покупка в Польше"
   ],
-  "summary": "Автопроверка 19.12 00:45: лучшая цена фаворита — ASUS TUF Gaming A16 (FA608UP) (16 ГБ · 512 ГБ) 6999 zł в Allegro (Super Sprzedawca), до цели 6500 zł не хватает 499 zł. В бюджете: Acer Nitro 16S AI (AN16S-61) (RTX 5070) за 6499 zł в Allegro (официальный магазин Acer).",
+  "summary": "Автопроверка 19.12 13:30: лучшая цена фаворита — ASUS TUF Gaming A16 (FA608UP) (16 ГБ · 512 ГБ) 6999 zł в Allegro (Super Sprzedawca), до цели 6500 zł не хватает 499 zł.",
   "offers": [
     {
       "id": "hyperx16-24-1tb",
@@ -85,7 +85,8 @@
         "Windows отдельно, в наличии всего 2 шт."
       ],
       "note": "Самая дешёвая новая RTX 5070 на 115 Вт, но не спешить: не меньше пяти владельцев серии AN16S-61 пишут о перезагрузках и зависаниях во сне, BIOS 1.53 не помог. Если брать — сразу проверить сон, пока можно вернуть. Версия с Ryzen AI 9 365 (10 ядер) — 6999 zł на Allegro у фирмы с рейтингом 99,6%.",
-      "techrate_note": "есть Nitro 16S AN16S-61 только с RTX 5070 Ti и Ryzen AI 9 365"
+      "techrate_note": "есть Nitro 16S AN16S-61 только с RTX 5070 Ti и Ryzen AI 9 365",
+      "auto_status": "прежняя цена не подтверждена автоматически; у других магазинов от 7299 zł"
     },
     {
       "id": "hyperx16-16-512",
@@ -289,7 +290,7 @@
       "ram_slots": 2,
       "m2_slots": 2,
       "slots_confirmed": true,
-      "shop": "Morele / Neonet",
+      "shop": "Morele / Neonet / x-kom",
       "price_pln": 7999,
       "lowest_seen_pln": 7999,
       "lowest_seen_date": "2026-12-16",
@@ -661,7 +662,7 @@
       "date": "2026-12-19",
       "id": "crosshair16-5070",
       "price_pln": 7999,
-      "source": "Автопроверка: Morele / Neonet"
+      "source": "Автопроверка: Morele / Neonet / x-kom"
     },
     {
       "date": "2026-12-19",
@@ -778,7 +779,7 @@
       "drop:hyperx16-amd-5070": 7999,
       "deal:nitro16s-5070": 6499
     },
-    "last_run": "2026-12-19T00:45+01:00",
+    "last_run": "2026-12-19T13:30+01:00",
     "last_ok_sources": 7,
     "claude_notified": [
       "Acer Nitro 16S AI (RTX 5070 115 Вт, Ryzen AI 7 350, QHD+ 180 Гц) — 6499 zł, новый, в официальном магазине Acer на Allegro. Без Windows, оставалось 2 шт. Процессор не HX. На форуме Acer жалобы на перезагрузки во сне — проверить в первые дни.",
@@ -789,7 +790,7 @@
     ]
   },
   "market": {
-    "checked_at": "2026-12-19T00:45+01:00",
+    "checked_at": "2026-12-19T13:30+01:00",
     "items": []
   }
 }
