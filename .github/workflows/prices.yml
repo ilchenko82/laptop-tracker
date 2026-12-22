@@ -2,8 +2,9 @@ name: Цены на ноутбук
 
 on:
   schedule:
-    # примерно каждые 2 часа с 7 до 23 по Варшаве (время в UTC; GitHub может запускать с задержкой до ~30 мин)
-    - cron: '23 6-22/2 * * *'
+    # GitHub часто пропускает запуски по расписанию, поэтому попыток много (каждые 30 мин, 7–23 по Варшаве, время в UTC),
+    # а шаг «Проверить, пора ли» пропускает сбор, если последний был меньше 100 минут назад.
+    - cron: '7,37 6-22 * * *'
   workflow_dispatch:
 
 permissions:
@@ -23,17 +24,39 @@ jobs:
         with:
           ref: main
 
+      - name: Проверить, пора ли
+        id: guard
+        if: github.event_name == 'schedule'
+        run: |
+          python3 - <<'EOF'
+          import json, os
+          from datetime import datetime, timezone
+          skip = False
+          try:
+              last = json.load(open('data.json'))['bot']['last_run']
+              age = (datetime.now(timezone.utc) - datetime.fromisoformat(last)).total_seconds() / 60
+              print(f'Последний сбор {last}, {age:.0f} мин назад')
+              skip = age < 100
+          except Exception as e:
+              print('Не удалось прочитать last_run:', e)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f'skip={str(skip).lower()}\n')
+          EOF
+
       - uses: actions/setup-python@v5
+        if: steps.guard.outputs.skip != 'true'
         with:
           python-version: '3.12'
 
       - name: Собрать цены
+        if: steps.guard.outputs.skip != 'true'
         env:
           ALLEGRO_CLIENT_ID: ${{ secrets.ALLEGRO_CLIENT_ID }}
           ALLEGRO_CLIENT_SECRET: ${{ secrets.ALLEGRO_CLIENT_SECRET }}
         run: python tracker/scrape.py
 
       - name: Сохранить data.json
+        if: steps.guard.outputs.skip != 'true'
         run: |
           git config user.name "laptop-tracker-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -47,6 +70,7 @@ jobs:
           exit 1
 
       - name: Уведомить (issue в GitHub)
+        if: steps.guard.outputs.skip != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
