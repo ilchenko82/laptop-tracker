@@ -175,11 +175,11 @@
       "ram_slots": 2,
       "m2_slots": 2,
       "slots_confirmed": true,
-      "shop": "Allegro (Super Sprzedawca)",
-      "price_pln": 6999,
+      "shop": "Allegro (X-ME_PL, Super Sprzedawca)",
+      "price_pln": 6899,
       "lowest_seen_pln": 5599,
       "lowest_seen_date": "2026-11-19",
-      "url": "https://allegro.pl/produkt/laptop-asus-tuf-gaming-a16-fa608up-r7-260-16gb-ssd-512gb-rtx5070-165hz-11305e7c-1ef8-4039-a5e6-2a2d763fb416",
+      "url": "https://allegro.pl/oferta/laptop-asus-tuf-gaming-a16-fa608up-r7165w-amd-ryzen-7-260-16-512gb-rtx5070-19177874357",
       "techrate": {
         "games": 7.9,
         "work": 7.3,
@@ -199,7 +199,7 @@
         "Экран FHD+ — проще OLED у HyperX",
         "Шумный в режиме Turbo (~54 дБА)"
       ],
-      "note": "6999 zł — на Allegro у фирмы со значком Super Sprzedawca; перед покупкой проверить продавца, что товар новый, и есть ли Windows. В магазинах дороже: 8299 zł в Neonet, 8599 zł в Media Expert. В ноябре бывал за 5599 zł в Media Expert, 16.12 — 5999 zł в RTV Euro AGD, но там товара временно нет: на его странице можно включить уведомление о наличии. Брать ниже ~6500 zł.",
+      "note": "6899 zł — на Allegro у фирмы X-ME_PL (Super Sprzedawca, 98% рекомендаций), новый, с Windows. В магазинах дороже: от 7899 zł. В ноябре бывал за 5599 zł в Media Expert, в RTV Euro AGD (5999 zł) товара по-прежнему нет. Брать ниже ~6500 zł.",
       "found_date": "2026-12-10",
       "auto_status": "прежняя цена не подтверждена автоматически; у других магазинов от 7999 zł"
     },
@@ -234,46 +234,6 @@
       ],
       "auto_status": "не найдено автоматически (Skąpiec/Morele) — проверить в x-kom/Ceneo",
       "techrate_note": "есть только TUF F16 FX608JMR с RTX 5060, версии FX608JPR с RTX 5070 нет"
-    },
-    {
-      "id": "omen16-outlet",
-      "status": "alt",
-      "model": "HP OMEN 16 (аутлет)",
-      "config": "Ultra 7 255H · 16 ГБ · 1 ТБ",
-      "gpu": "RTX 5070",
-      "tgp_w": 115,
-      "tgp_confirmed": true,
-      "screen": "16\" IPS FHD+ 144 Гц",
-      "upgrade": "2× SO-DIMM, 2× M.2 2280",
-      "shop": "x-kom Outlet",
-      "price_pln": 6110,
-      "lowest_seen_pln": 6110,
-      "lowest_seen_date": "2026-12-09",
-      "url": "https://www.x-kom.pl/p/1616079-laptop-15-16-hp-outlet-omen-16-ultra-7-255h-16gb-1tb-rtx5070-144hz.html",
-      "techrate": {
-        "games": 7.9,
-        "work": 7.2,
-        "display": 6.8,
-        "stability": 8.1,
-        "class": "C",
-        "name": "HP OMEN 16-am0000",
-        "url": "https://app.techrate.com.ua/laptops/hp-omen-16-am0000-c383"
-      },
-      "note": "Аутлет, состояние «очень хорошее», последние штуки. Мощность 115 Вт подтверждена по TechRate. Брать, только если устраивает не новый ноутбук и есть внешний монитор.",
-      "screen_in": 16,
-      "ram_slots": 2,
-      "m2_slots": 2,
-      "slots_confirmed": true,
-      "pros": [
-        "Самая дешёвая RTX 5070 на 115 Вт в подборке",
-        "Хорошо охлаждает видеокарту (~75 °C в играх)",
-        "Гарантия продавца 24 месяца"
-      ],
-      "cons": [
-        "Не новый: возможны царапины, нет коробки",
-        "Экран бледный: ~62% sRGB, 300 нит",
-        "Процессор не HX, в максимуме очень шумный"
-      ]
     },
     {
       "id": "crosshair16-5070",
@@ -758,6 +718,12 @@
       "id": "nitro18-5070",
       "price_pln": 8899,
       "source": "Автопроверка: x-kom"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "tuf-a16-5070",
+      "price_pln": 6899,
+      "source": "Allegro (X-ME_PL)"
     }
   ],
   "alerts": [
@@ -850,6 +816,11 @@
       "date": "2026-12-18",
       "level": "info",
       "text": "Acer Nitro 16 AI с RTX 5070 Ti убран из подборки: акция Media Expert закончилась, сейчас 10 999–11 299 zł — далеко за бюджетом. Новых подходящих акций на 16\" с RTX 5070 и выше сегодня не найдено."
+    },
+    {
+      "date": "2026-12-22",
+      "level": "info",
+      "text": "HP OMEN 16 из аутлета x-kom (RTX 5070, 6110 zł) распродан — убран из подборки. ASUS TUF A16 с RTX 5070 — 6899 zł на Allegro (X-ME_PL, Super Sprzedawca), до цели 6500 zł ещё 399 zł."
     }
   ],
   "bot": {

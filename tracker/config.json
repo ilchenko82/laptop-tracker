@@ -82,10 +82,6 @@
         "1 ?TB"
       ]
     },
-    "omen16-outlet": {
-      "manual": true,
-      "_note": "Аутлет x-kom — Skąpiec его не показывает, x-kom закрыт от автоматических запросов. Цену обновляет ежедневная проверка Claude."
-    },
     "tuf-a16-5070": {
       "skapiec": [
         "FA608UP"
@@ -104,15 +100,15 @@
         {
           "dealer": "euro",
           "price": 5999,
-          "until": "2026-12-20"
+          "until": "2026-12-27"
         },
         {
           "dealer": "oleole",
           "price": 5999,
-          "until": "2026-12-20"
+          "until": "2026-12-27"
         }
       ],
-      "_note": "ignore: 16.12 в RTV Euro AGD/OleOle товар распродан, но Skąpiec и Ceneo показывают 5999 zł; 17.12 на карточке RTV (https://www.euro.com.pl/laptopy-i-netbooki/asus-laptop-asus-tuf-a16-r7-64-512-5070-w11.bhtml) «tymczasowo niedostępny». Проверять карточку магазина ежедневно: не в наличии — продлить until, появился — убрать ignore."
+      "_note": "ignore: 16.12 в RTV Euro AGD/OleOle товар распродан, но Skąpiec и Ceneo показывают 5999 zł; 17.12 на карточке RTV (https://www.euro.com.pl/laptopy-i-netbooki/asus-laptop-asus-tuf-a16-r7-64-512-5070-w11.bhtml) «tymczasowo niedostępny». Проверять карточку магазина ежедневно: не в наличии — продлить until, появился — убрать ignore. 22.12: на карточке RTV снова «tymczasowo niedostępny», until продлён."
     },
     "nitro16s-5070": {
       "skapiec": [
