@@ -21,6 +21,7 @@ DELAY = 1.5
 
 log = lambda *a: print(*a, file=sys.stderr, flush=True)
 _cache, _save_dir, _n = {}, None, [0]
+_fail = {}  # хост -> последняя ошибка (для отчёта о блокировках)
 
 
 def fetch(url):
@@ -41,6 +42,8 @@ def fetch(url):
             return text
         except Exception as e:  # noqa
             log(f'  ! {url} попытка {attempt + 1}: {e}')
+            host = urllib.parse.urlparse(url).netloc
+            _fail.setdefault(host, {})[str(e)[:40]] = _fail.get(host, {}).get(str(e)[:40], 0) + 1
             time.sleep(5 * (attempt + 1))
     _cache[url] = None
     return None
@@ -469,6 +472,9 @@ def main():
             extra += f" Новая находка в бюджете: {c['family']} ({c['gpu']}) за {c['price_pln']} zł в {c['shop']}."
         data['summary'] = (f"Автопроверка {now:%d.%m %H:%M}: лучшая цена фаворита — {b['model']} ({cfg}) "
                            f"{b['price_pln']} zł в {b['shop']}, {verdict}{extra}")
+    for host, errs in _fail.items():
+        report['errors'].append(f"{host}: " + ', '.join(f'{k} ×{v}' for k, v in errs.items()))
+    state['source_errors'] = report['errors'][:10]
     state['last_run'] = report['checked_at']
     state['last_ok_sources'] = ok_sources
     if ok_sources:
