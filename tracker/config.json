@@ -175,6 +175,23 @@
         "2 ?TB",
         "5070 ?Ti"
       ]
+    },
+    "nitro16ai-5070": {
+      "skapiec": [
+        "NH.QXZEP.001"
+      ],
+      "morele": "NH.QXZEP.001",
+      "allegro": "NH.QXZEP.001",
+      "match": [
+        "QXZEP\\.?001|AN16-61.*365.*RTX ?5070|Nitro 16.*Ryzen AI 9 365.*RTX ?5070"
+      ],
+      "exclude": [
+        "/ ?(24|32|40|48|56|64) ?GB",
+        "2 ?TB",
+        "5070 ?Ti",
+        "Nitro 16S",
+        "AN16S"
+      ]
     }
   },
   "discovery": {

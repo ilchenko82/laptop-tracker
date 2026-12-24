@@ -237,6 +237,40 @@
       "techrate_note": "есть только TUF F16 FX608JMR с RTX 5060, версии FX608JPR с RTX 5070 нет"
     },
     {
+      "id": "nitro16ai-5070",
+      "status": "alt",
+      "model": "Acer Nitro 16 AI (AN16-61)",
+      "config": "Ryzen AI 9 365 · 16 ГБ · 1 ТБ · без Windows (NH.QXZEP.001)",
+      "gpu": "RTX 5070",
+      "tgp_w": 115,
+      "tgp_confirmed": true,
+      "screen": "16\" IPS QHD+ 180 Гц",
+      "screen_in": 16,
+      "upgrade": "2× SO-DIMM, 2× M.2",
+      "ram_slots": 2,
+      "m2_slots": 2,
+      "slots_confirmed": true,
+      "shop": "Topcomp",
+      "price_pln": 7399,
+      "lowest_seen_pln": 7399,
+      "lowest_seen_date": "2026-12-24",
+      "url": "https://topcomp.pl/product-pol-5214-Laptop-Acer-Nitro-16-180Hz-WQXGA-AMD-Ryzen-AI-9-365-DDR5-16GB-SSD-1TB-RTX-5070-NO-OS.html",
+      "found_date": "2026-12-24",
+      "techrate": null,
+      "techrate_note": "есть только версия с RTX 5070 Ti и Ryzen AI 7 350",
+      "pros": [
+        "QHD+ 180 Гц, 100% sRGB — годится для 3D",
+        "Апгрейд: 2× SO-DIMM и 2× M.2, USB4",
+        "Батарея 90 Вт·ч, блок 230 Вт"
+      ],
+      "cons": [
+        "Ryzen AI 9 365 (10 ядер) слабее HX в рендере",
+        "Шумный в Turbo, вес ~2,4 кг",
+        "Без Windows; выше бюджета на ~600 zł"
+      ],
+      "note": "Новый, в наличии в Topcomp (3 шт.) за 7399 zł; в RTV Euro AGD и OleOle 7999 zł. Дешевле HyperX OMEN 16 AMD, но процессор не HX."
+    },
+    {
       "id": "crosshair16-5070",
       "status": "alt",
       "model": "MSI Crosshair 16 HX (E14WGK-204XPLY)",
@@ -774,6 +808,12 @@
       "id": "crosshair16-5070",
       "price_pln": 7999,
       "source": "Автопроверка: Neonet"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "nitro16ai-5070",
+      "price_pln": 7399,
+      "source": "Ceneo → Topcomp (проверено в магазине)"
     }
   ],
   "alerts": [
@@ -871,6 +911,11 @@
       "date": "2026-12-22",
       "level": "info",
       "text": "HP OMEN 16 из аутлета x-kom (RTX 5070, 6110 zł) распродан — убран из подборки. ASUS TUF A16 с RTX 5070 — 6899 zł на Allegro (X-ME_PL, Super Sprzedawca), до цели 6500 zł ещё 399 zł."
+    },
+    {
+      "date": "2026-12-24",
+      "level": "info",
+      "text": "Новая модель: Acer Nitro 16 AI с RTX 5070 (115 Вт, Ryzen AI 9 365, QHD+ 180 Гц, 1 ТБ, без Windows) — 7399 zł в Topcomp, в наличии. В других магазинах 7999 zł. Выше бюджета на 599 zł, процессор не HX."
     }
   ],
   "bot": {
