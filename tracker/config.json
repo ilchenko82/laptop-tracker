@@ -210,7 +210,6 @@
       "Legion Pro 7",
       "OMEN MAX 16",
       "Predator Helios Neo 16",
-      "Gigabyte Gaming A16 PRO",
       "MSI Vector 16",
       "Acer Nitro 16S",
       "MSI Crosshair 16 HX",
@@ -274,11 +273,6 @@
         "confirmed": true
       },
       {
-        "name": "Gigabyte Gaming A16 PRO",
-        "match": "Gaming A16 PRO|A16 PRO",
-        "confirmed": false
-      },
-      {
         "name": "MSI Vector 16 HX",
         "match": "Vector 16",
         "confirmed": false
@@ -317,7 +311,8 @@
       "FX610",
       "FX607",
       "Nitro V",
-      "GAMING A1[68] (3[WV]H|GA[68]3H|CWH)|3WHK3"
+      "GAMING A1[68] (3[WV]H|GA[68]3H|CWH)|3WHK3",
+      "Gaming A16 PRO|A16 PRO|A16P"
     ],
     "max_price": 8000,
     "min_gpu": "RTX 5070"
