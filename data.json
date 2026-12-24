@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:35+01:00",
+  "updated_at": "2026-12-24T12:18+01:00",
   "budget_pln": 6800,
   "alert_pln": 6500,
   "eur_pln_note": "1600 € ≈ 6800 zł",
@@ -11,7 +11,7 @@
     "Игры + инженерная 3D-графика, запас на годы",
     "Бюджет 1000–1600 € (до ~6800 zł), покупка в Польше"
   ],
-  "summary": "Автопроверка 24.12 09:35: лучшая цена фаворита — ASUS TUF Gaming A16 (FA608UP) (16 ГБ · 512 ГБ) 6899 zł в Allegro (X-ME_PL, Super Sprzedawca), до цели 6500 zł не хватает 399 zł.",
+  "summary": "Автопроверка 24.12 12:18: лучшая цена фаворита — ASUS TUF Gaming A16 (FA608UP) (16 ГБ · 512 ГБ) 6899 zł в Allegro (X-ME_PL, Super Sprzedawca), до цели 6500 zł не хватает 399 zł.",
   "offers": [
     {
       "id": "hyperx16-24-1tb",
@@ -268,7 +268,8 @@
         "Шумный в Turbo, вес ~2,4 кг",
         "Без Windows; выше бюджета на ~600 zł"
       ],
-      "note": "Новый, в наличии в Topcomp (3 шт.) за 7399 zł; в RTV Euro AGD и OleOle 7999 zł. Дешевле HyperX OMEN 16 AMD, но процессор не HX."
+      "note": "Новый, в наличии в Topcomp (3 шт.) за 7399 zł; в RTV Euro AGD и OleOle 7999 zł. Дешевле HyperX OMEN 16 AMD, но процессор не HX.",
+      "auto_status": "не найдено автоматически (Skąpiec/Morele) — проверить в x-kom/Ceneo"
     },
     {
       "id": "crosshair16-5070",
@@ -934,7 +935,7 @@
       "drop:hyperx16-amd-5070": 7999,
       "deal:nitro16s-5070": 6499
     },
-    "last_run": "2026-12-24T09:35+01:00",
+    "last_run": "2026-12-24T12:18+01:00",
     "last_ok_sources": 4,
     "claude_notified": [
       "Acer Nitro 16S AI (RTX 5070 115 Вт, Ryzen AI 7 350, QHD+ 180 Гц) — 6499 zł, новый, в официальном магазине Acer на Allegro. Без Windows, оставалось 2 шт. Процессор не HX. На форуме Acer жалобы на перезагрузки во сне — проверить в первые дни.",
@@ -944,11 +945,11 @@
       "Acer Nitro 16 AI с RTX 5070 Ti (12 ГБ, 115 Вт, Ryzen AI 7 350, QHD+ 180 Гц, 1 ТБ, Windows) — 7399 zł в Media Expert с промокодом L1612-030127 до 03.01, без кода 10 999 zł. Оставалось 11 шт. Выше бюджета на 599 zł, процессор не HX."
     ],
     "source_errors": [
-      "www.skapiec.pl: HTTP Error 403: Forbidden ×87"
+      "www.skapiec.pl: HTTP Error 403: Forbidden ×90"
     ]
   },
   "market": {
-    "checked_at": "2026-12-24T09:35+01:00",
+    "checked_at": "2026-12-24T12:18+01:00",
     "items": []
   }
 }
