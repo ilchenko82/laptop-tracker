@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T20:55+01:00",
+  "updated_at": "2026-12-25T01:06+01:00",
   "budget_pln": 6800,
   "alert_pln": 6500,
   "eur_pln_note": "1600 € ≈ 6800 zł",
@@ -11,7 +11,7 @@
     "Игры + инженерная 3D-графика, запас на годы",
     "Бюджет 1000–1600 € (до ~6800 zł), покупка в Польше"
   ],
-  "summary": "Автопроверка 24.12 20:55: лучшая цена фаворита — ASUS TUF Gaming A16 (FA608UP) (16 ГБ · 512 ГБ) 6899 zł в Allegro (X-ME_PL, Super Sprzedawca), до цели 6500 zł не хватает 399 zł.",
+  "summary": "Автопроверка 25.12 01:06: лучшая цена фаворита — ASUS TUF Gaming A16 (FA608UP) (16 ГБ · 512 ГБ) 6899 zł в Allegro (X-ME_PL, Super Sprzedawca), до цели 6500 zł не хватает 399 zł.",
   "offers": [
     {
       "id": "hyperx16-24-1tb",
@@ -815,6 +815,30 @@
       "id": "nitro16ai-5070",
       "price_pln": 7399,
       "source": "Ceneo → Topcomp (проверено в магазине)"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "hyperx16-24-1tb",
+      "price_pln": 7099,
+      "source": "Автопроверка: Morele"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "hyperx16-16-512",
+      "price_pln": 7499,
+      "source": "Автопроверка: Neonet"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "hyperx16-amd-5070",
+      "price_pln": 7999,
+      "source": "Автопроверка: Morele"
+    },
+    {
+      "date": "2026-12-25",
+      "id": "crosshair16-5070",
+      "price_pln": 7999,
+      "source": "Автопроверка: Neonet"
     }
   ],
   "alerts": [
@@ -935,7 +959,7 @@
       "drop:hyperx16-amd-5070": 7999,
       "deal:nitro16s-5070": 6499
     },
-    "last_run": "2026-12-24T20:55+01:00",
+    "last_run": "2026-12-25T01:06+01:00",
     "last_ok_sources": 4,
     "claude_notified": [
       "Acer Nitro 16S AI (RTX 5070 115 Вт, Ryzen AI 7 350, QHD+ 180 Гц) — 6499 zł, новый, в официальном магазине Acer на Allegro. Без Windows, оставалось 2 шт. Процессор не HX. На форуме Acer жалобы на перезагрузки во сне — проверить в первые дни.",
@@ -949,7 +973,7 @@
     ]
   },
   "market": {
-    "checked_at": "2026-12-24T20:55+01:00",
+    "checked_at": "2026-12-25T01:06+01:00",
     "items": []
   }
 }
