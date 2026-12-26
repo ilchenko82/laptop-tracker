@@ -243,6 +243,11 @@
         "confirmed": true
       },
       {
+        "name": "ASUS TUF Gaming A16 (Ryzen 9 8940HX)",
+        "match": "FA608P",
+        "confirmed": false
+      },
+      {
         "name": "ASUS TUF Gaming A18",
         "match": "FA808U",
         "confirmed": true
