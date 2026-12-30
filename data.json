@@ -15,7 +15,7 @@
   "offers": [
     {
       "id": "hyperx16-24-1tb",
-      "status": "top",
+      "status": "watch",
       "model": "HyperX OMEN 16",
       "config": "i7-14650HX · 24 ГБ · 1 ТБ · Windows 11 (D9SB8EA)",
       "gpu": "RTX 5070",
@@ -37,7 +37,7 @@
         "name": "HP HyperX OMEN 16-am2000",
         "url": "https://app.techrate.com.ua/laptops/hp-hyperx-omen-16-am2000-c408"
       },
-      "note": "7099 zł — без зарядки, с блоком HP 330 Вт в Morele 7299 zł. В карточке Morele указан TGP 85 Вт, но тесты этой серии показывают 112–115 Вт: уточнить перед покупкой. Систематических жалоб на форумах не найдено.",
+      "note": "Акция Morele за 7099 zł закончилась: 30.12 везде 9998 zł (Morele, Ceneo). Похожий вариант 24 ГБ/512 ГБ без Windows — 8099 zł в x-kom. Ждём возврата цены около 7100 zł.",
       "screen_in": 16,
       "ram_slots": 2,
       "m2_slots": 2,
@@ -1061,6 +1061,11 @@
       "date": "2026-12-24",
       "level": "info",
       "text": "Новая модель: Acer Nitro 16 AI с RTX 5070 (115 Вт, Ryzen AI 9 365, QHD+ 180 Гц, 1 ТБ, без Windows) — 7399 zł в Topcomp, в наличии. В других магазинах 7999 zł. Выше бюджета на 599 zł, процессор не HX."
+    },
+    {
+      "date": "2026-12-30",
+      "level": "info",
+      "text": "HyperX OMEN 16 (24 ГБ, 1 ТБ, Windows, D9SB8EA) подорожал с 7099 до 9998 zł — акция Morele закончилась, на Ceneo тоже 9998 zł. Переведён в «по акции». Базовая версия 16 ГБ/512 ГБ по-прежнему 7499 zł (x-kom, Neonet)."
     }
   ],
   "bot": {
